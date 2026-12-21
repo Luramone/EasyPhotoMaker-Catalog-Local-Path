@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 2,
+  "packId": "canon-eos-r50",
+  "packVersion": 1,
+  "camera": {
+    "id": "canon-eos-r50",
+    "brand": "Canon",
+    "model": "EOS R50",
+    "controlModel": "interchangeableLens",
+    "mount": {
+      "id": "canon-rf",
+      "acceptsNative": [
+        "canon-rf",
+        "canon-rf-s"
+      ],
+      "displayName": "RF (RF y RF-S directos; EF/EF-S con adaptador EF-EOS R)"
+    },
+    "sensor": {
+      "format": "aps-c",
+      "type": "APS-C CMOS",
+      "megapixels": 24.2,
+      "cropFactor": 1.6,
+      "pixelPitchMicrons": 3.72
+    },
+    "iso": {
+      "base": 100,
+      "normalMin": 100,
+      "normalMax": 32000,
+      "expandedMax": 51200,
+      "preferredMax": 6400
+    },
+    "exposureModes": [
+      {
+        "semanticId": "sceneIntelligentAuto",
+        "deviceLabel": "A+",
+        "name": "Escena inteligente automática",
+        "use": "La cámara decide todo. Para empezar, poco control."
+      },
+      {
+        "semanticId": "hybridAuto",
+        "deviceLabel": "Híbrido",
+        "name": "Automático híbrido",
+        "use": "Como A+ pero graba 2–4 s de vídeo antes de cada foto y monta un resumen del día."
+      },
+      {
+        "semanticId": "program",
+        "deviceLabel": "P",
+        "name": "Programa",
+        "use": "La cámara fija velocidad y diafragma; tú el resto."
+      },
+      {
+        "semanticId": "shutterPriority",
+        "deviceLabel": "Tv",
+        "name": "Prioridad a la velocidad",
+        "use": "Fijas la velocidad. Para congelar o mostrar movimiento."
+      },
+      {
+        "semanticId": "aperturePriority",
+        "deviceLabel": "Av",
+        "name": "Prioridad al diafragma",
+        "use": "Fijas la apertura. El más usado en foto general: controlas la profundidad de campo."
+      },
+      {
+        "semanticId": "manual",
+        "deviceLabel": "M",
+        "name": "Manual",
+        "use": "Control total. Con ISO Auto sigue siendo cómodo. Para Bulb, selecciona BULB como velocidad en M."
+      },
+      {
+        "semanticId": "scene",
+        "deviceLabel": "SCN",
+        "name": "Escenas",
+        "use": "Retrato, paisaje, deportes, noche a mano… la cámara elige los ajustes del tipo de foto. Útil si no quieres pensar; el asistente te da lo mismo con más control en Av/Tv."
+      }
+    ],
+    "shutterModes": [
+      {
+        "id": "mechanical",
+        "name": "Mecánico",
+        "flashSupported": true,
+        "flashSyncSeconds": 0.004,
+        "fastestSeconds": 0.00025,
+        "maxBurstFps": 12
+      },
+      {
+        "id": "electronicFirstCurtain",
+        "name": "Primera cortinilla electrónica",
+        "flashSupported": true,
+        "flashSyncSeconds": 0.004,
+        "fastestSeconds": 0.00025,
+        "maxBurstFps": 12
+      },
+      {
+        "id": "electronic",
+        "name": "Electrónico",
+        "flashSupported": false,
+        "fastestSeconds": 0.000125,
+        "maxBurstFps": 15
+      }
+    ],
+    "af": {
+      "operations": [
+        "single",
+        "continuous",
+        "manual"
+      ],
+      "subjectDetection": [
+        "people",
+        "animals",
+        "vehicles"
+      ],
+      "labels": {
+        "single": "One-Shot",
+        "continuous": "Servo",
+        "manual": "MF"
+      }
+    },
+    "meteringModes": [
+      "evaluative",
+      "partial",
+      "spot",
+      "centerWeighted"
+    ],
+    "stabilization": {
+      "body": false,
+      "note": "Sin IBIS: la estabilización depende del objetivo (IS) o del IS digital en vídeo. A mano, respeta la regla 1/(focal eq.) sin margen extra."
+    },
+    "video": {
+      "summary": "4K 30p sobremuestreado desde 6K · FHD 60p · FHD 120p sin sonido (cámara lenta) · límite 1 h"
+    },
+    "storage": "Una ranura SD UHS-I (las tarjetas UHS-II funcionan a velocidad UHS-I)",
+    "battery": "LP-E17 · ≈440 disparos con pantalla, 310 con visor (CIPA)",
+    "notes": [
+      "Cámara muy ligera (375 g) pensada para empezar: sin dial Fv ni modos C1/C2; el control está en Av, Tv y M con ISO Auto.",
+      "Flash integrado NG 6 (cubre 18 mm): solo vale como relleno a 1–2 m. Para más, flash externo en la zapata multifunción (sin terminal PC).",
+      "Obturador mecánico hasta 1/4000: a pleno sol con f/1.8 necesitarás el electrónico (1/8000) o un ND.",
+      "Sin IBIS: elige objetivos con IS (RF-S 18-45 IS, RF-S 18-150 IS, RF-S 55-210 IS) o sube la velocidad.",
+      "Ráfaga: 12 fps mecánico / 15 fps electrónico, pero el búfer RAW es corto (7 fotos): dispara en ráfagas breves o en JPEG/C-RAW para deporte.",
+      "El visor es pequeño (0,39\"): para enfoque manual fino usa la pantalla con lupa y focus peaking."
+    ],
+    "warnings": [
+      "El obturador electrónico puede deformar sujetos rápidos (rolling shutter) y produce bandas bajo luz LED/fluorescente: para deporte en interior usa el mecánico.",
+      "Con flash externo el obturador electrónico no dispara el flash: usa mecánico o primera cortinilla electrónica (sincro 1/250).",
+      "Nunca apuntes al Sol sin filtro solar certificado delante del objetivo: el sensor se daña aunque no mires por el visor."
+    ],
+    "ndReference": [
+      {
+        "name": "CPL",
+        "stops": 1.5
+      },
+      {
+        "name": "ND2",
+        "stops": 1
+      },
+      {
+        "name": "ND4",
+        "stops": 2
+      },
+      {
+        "name": "ND8",
+        "stops": 3
+      },
+      {
+        "name": "ND64",
+        "stops": 6
+      },
+      {
+        "name": "ND1000",
+        "stops": 10
+      },
+      {
+        "name": "ND100000 (solar)",
+        "stops": 16.6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Canon Europe — EOS R50 especificaciones",
+      "url": "https://www.canon-europe.com/cameras/eos-r50/specifications/",
+      "checkedOn": "2026-12-21"
+    }
+  ]
+}

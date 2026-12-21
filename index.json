@@ -85,6 +85,26 @@
         "pro"
       ],
       "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "canon-eos-r50",
+      "kind": "camera",
+      "brand": "Canon",
+      "model": "EOS R50",
+      "controlModel": "interchangeableLens",
+      "mountId": "canon-rf",
+      "sensor": "aps-c",
+      "packVersion": 1,
+      "schemaVersion": 2,
+      "file": "packs/cameras/canon-eos-r50.json",
+      "sha256": "c96cce43ee9c8ed25cbe17d258fe2aeff8e1b563e31473067f13bd20026e2a00",
+      "bytes": 5784,
+      "keywords": [
+        "canon",
+        "eos",
+        "r50"
+      ],
+      "updatedAt": "2026-12-21"
     }
   ],
   "accessories": [
