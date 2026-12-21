@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "filtro-nd100000-67",
+  "packVersion": 1,
+  "accessory": {
+    "id": "filtro-nd100000-67",
+    "kind": "filter",
+    "name": "K&F ND100000 solar 67 mm (ISO 12312-2)",
+    "details": "SOLO sol y eclipses. Directo en el Sigma 10-18",
+    "features": [
+      "nd-solar"
+    ],
+    "guide": {
+      "summary": "Filtro solar ND100000 (≈16,6 pasos, certificado ISO 12312-2) para fotografiar el Sol, manchas solares y eclipses parciales. Es el ÚNICO filtro de tu equipo con el que se puede apuntar al Sol.",
+      "setup": [
+        "Enróscalo DELANTE del objetivo antes de apuntar al Sol y antes de mirar por la pantalla. Nunca lo pongas detrás ni uses un ND normal.",
+        "Comprueba que no tiene arañazos ni poros mirándolo a contraluz: si pasa luz blanca por algún punto, no lo uses.",
+        "Enfoque manual: enfoca al borde del disco solar con la lupa 10×."
+      ],
+      "inUse": [
+        "Punto de partida: f/8, 1/500–1/2000, ISO 100; ajusta por el histograma, el disco no debe quemarse.",
+        "Usa el visor electrónico de la R7 sin problema (es una pantalla), pero nunca mires al Sol a ojo desnudo ni por un visor óptico (la 2000D) sin filtro certificado.",
+        "En eclipse total, SOLO durante la totalidad se quita el filtro; se vuelve a poner en cuanto aparece el primer destello.",
+        "Dispara en ráfaga corta y revisa: el Sol se mueve rápido a 448 mm."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "sol",
+            "eclipse"
+          ],
+          "tip": "EF 70-200 + Extender 1.4x (280 mm, eq. 448) a f/8, 1/1000, ISO 100, trípode, IS OFF, temporizador 2 s."
+        }
+      ],
+      "cautions": [
+        "Cualquier daño en el filtro lo invalida: guárdalo en su caja.",
+        "El sensor también se daña: nunca apuntes al Sol sin él, ni con el móvil.",
+        "Para la Luna NO sirve: es demasiado oscuro."
+      ],
+      "specs": [
+        "ND 100000 (≈16,6 EV) · ISO 12312-2 · 67 mm"
+      ],
+      "sources": [
+        {
+          "title": "K&F Concept — filtro solar ND100000 (web oficial)",
+          "url": "https://www.kentfaith.com/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "K&F Concept — filtro solar ND100000 (web oficial)",
+      "url": "https://www.kentfaith.com/"
+    }
+  ]
+}

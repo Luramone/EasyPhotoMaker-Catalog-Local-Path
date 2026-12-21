@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "tripode-carbono",
+  "packVersion": 1,
+  "accessory": {
+    "id": "tripode-carbono",
+    "kind": "tripod",
+    "name": "Trípode K&F Concept carbono 162 cm",
+    "details": "Rótula de bola 36 mm, placa rápida. En trípode: IBIS/IS off, temporizador 2 s",
+    "features": [
+      "tripod"
+    ],
+    "guide": {
+      "summary": "Trípode de fibra de carbono de 162 cm con rótula de bola: la base de toda foto larga (noche, astro, agua sedosa, paisaje a f/11, Luna) y del seguidor Nomad.",
+      "setup": [
+        "Despliega primero las secciones GRUESAS (las de arriba) y deja la fina para el final; la columna central solo si es imprescindible: es lo que más vibra.",
+        "Patas bien abiertas y una pata apuntando hacia el sujeto para poder situarte entre las otras dos.",
+        "Cuelga la mochila del gancho central en viento; en suelo blando clava las puntas.",
+        "Apaga el IS del objetivo (o el IBIS si la cámara no lo detecta) en exposiciones largas y usa temporizador 2 s o el intervalómetro."
+      ],
+      "inUse": [
+        "Nivel de burbuja: nivélalo antes de montar el Nomad; después solo tocas la rótula.",
+        "Rótula de bola: afloja, encuadra, aprieta; luego usa el ajuste de fricción para encuadres finos.",
+        "Con el EF 70-200 f/2.8 usa la zapata del objetivo, no la de la cámara.",
+        "En frío la fibra de carbono no quema las manos como el aluminio; tras playa o río, aclara las patas con agua dulce y sécalas extendidas."
+      ],
+      "sceneTips": [
+        {
+          "categories": [
+            "noche"
+          ],
+          "tip": "Columna central abajo, mochila colgada, IS OFF, temporizador 2 s u obturador electrónico de primera cortinilla para evitar vibración."
+        },
+        {
+          "sceneIds": [
+            "agua-sedosa",
+            "cascada"
+          ],
+          "tip": "Puntas clavadas en el lecho; comprueba que no se hunde entre tomas."
+        },
+        {
+          "sceneIds": [
+            "paisaje-dia",
+            "panoramica"
+          ],
+          "tip": "Nivela la base y gira solo el pan de la rótula para panorámicas sin escalones."
+        }
+      ],
+      "cautions": [
+        "No lo dejes extendido al viento con la cámara sola.",
+        "Revisa de vez en cuando los cierres de las patas: con arena se aflojan."
+      ],
+      "specs": [
+        "Fibra de carbono · 162 cm máx. · rótula de bola · gancho central"
+      ],
+      "sources": [
+        {
+          "title": "K&F Concept — trípodes de carbono (web oficial)",
+          "url": "https://www.kentfaith.com/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "K&F Concept — trípodes de carbono (web oficial)",
+      "url": "https://www.kentfaith.com/"
+    }
+  ]
+}

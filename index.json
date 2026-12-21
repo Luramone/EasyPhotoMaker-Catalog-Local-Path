@@ -1,0 +1,710 @@
+{
+  "catalogVersion": 1,
+  "generatedAt": "2026-12-21",
+  "baseURL": "https://raw.githubusercontent.com/Luramone/EasyPhotoMaker-Catalog-Local-Path/main/",
+  "requestURL": "https://github.com/Luramone/EasyPhotoMaker-Catalog-Local-Path/issues/new?labels=peticion&title=Pedir%20ficha%3A%20",
+  "cameras": [
+    {
+      "id": "canon-eos-r7",
+      "kind": "camera",
+      "brand": "Canon",
+      "model": "EOS R7",
+      "controlModel": "interchangeableLens",
+      "mountId": "canon-rf",
+      "sensor": "aps-c",
+      "packVersion": 1,
+      "schemaVersion": 2,
+      "file": "packs/cameras/canon-eos-r7.json",
+      "sha256": "aef06d1e4420c7a8070cc6c9787a4acabb0b555f5c6b3359d318507527fd6e70",
+      "bytes": 34448,
+      "keywords": [
+        "canon",
+        "eos",
+        "r7"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "canon-eos-r10",
+      "kind": "camera",
+      "brand": "Canon",
+      "model": "EOS R10",
+      "controlModel": "interchangeableLens",
+      "mountId": "canon-rf",
+      "sensor": "aps-c",
+      "packVersion": 1,
+      "schemaVersion": 2,
+      "file": "packs/cameras/canon-eos-r10.json",
+      "sha256": "7cc992941f50c25103a0b7b45f9530e981c78a8bd47ab1a3d2fab60ae015675b",
+      "bytes": 5087,
+      "keywords": [
+        "canon",
+        "eos",
+        "r10"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "canon-eos-2000d",
+      "kind": "camera",
+      "brand": "Canon",
+      "model": "EOS 2000D",
+      "controlModel": "interchangeableLens",
+      "mountId": "canon-ef",
+      "sensor": "aps-c",
+      "packVersion": 1,
+      "schemaVersion": 2,
+      "file": "packs/cameras/canon-eos-2000d.json",
+      "sha256": "32380557a9fde3722d68aa03a7aa5e8a2f601213d035dca3cc377e311950cf84",
+      "bytes": 4416,
+      "keywords": [
+        "2000d",
+        "canon",
+        "eos"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "apple-iphone-17-pro-max",
+      "kind": "camera",
+      "brand": "Apple",
+      "model": "iPhone 17 Pro Max",
+      "controlModel": "phone",
+      "mountId": "apple-iphone-17-pro-max-builtin",
+      "sensor": "phone",
+      "packVersion": 1,
+      "schemaVersion": 2,
+      "file": "packs/cameras/apple-iphone-17-pro-max.json",
+      "sha256": "f66b25f40bf8c97b163c12ef630dc3393cb7c0d153683f23c10272f310d81e9f",
+      "bytes": 4949,
+      "keywords": [
+        "17",
+        "apple",
+        "iphone",
+        "max",
+        "pro"
+      ],
+      "updatedAt": "2026-12-21"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "sigma-18-50",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Sigma 18-50mm f/2.8 DC DN",
+      "mountId": "canon-rf-s",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/sigma-18-50.json",
+      "sha256": "b413012771461bbea6beef719e6d6e8c41f86ebb09797c0dc98e57cc69f26561",
+      "bytes": 2829,
+      "keywords": [
+        "18-50mm",
+        "2.8",
+        "dc",
+        "dn",
+        "f",
+        "lens",
+        "sigma"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "sigma-10-18",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Sigma 10-18mm f/2.8 DC DN",
+      "mountId": "canon-rf-s",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/sigma-10-18.json",
+      "sha256": "ce8c09c903bbf557490b8eed2577c908a6a8c251c1748a95980008d8a07586c4",
+      "bytes": 2828,
+      "keywords": [
+        "10-18mm",
+        "2.8",
+        "dc",
+        "dn",
+        "f",
+        "lens",
+        "sigma"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "rf-50",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon RF 50mm f/1.8 STM",
+      "mountId": "canon-rf",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/rf-50.json",
+      "sha256": "2ddcfe1aa2ed3e44b6f254b5d07fc78123110b7b1be9503f1370edc0268a02a8",
+      "bytes": 2123,
+      "keywords": [
+        "1.8",
+        "50mm",
+        "canon",
+        "f",
+        "lens",
+        "rf",
+        "stm"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "rf-16",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon RF 16mm f/2.8 STM",
+      "mountId": "canon-rf",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/rf-16.json",
+      "sha256": "db70005fc60c3d0f97dc5620b36d532b531c91349c14717b2aeb9ff98393159b",
+      "bytes": 2236,
+      "keywords": [
+        "16mm",
+        "2.8",
+        "canon",
+        "f",
+        "lens",
+        "rf",
+        "stm"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "ef-70-200",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon EF 70-200mm f/2.8L IS II",
+      "mountId": "canon-ef",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/ef-70-200.json",
+      "sha256": "e744e878f3170f0bab6416fbffb4ec9e620b2802ac72ce504e37154bbc191c90",
+      "bytes": 4314,
+      "keywords": [
+        "2.8l",
+        "70-200mm",
+        "canon",
+        "ef",
+        "f",
+        "ii",
+        "is",
+        "lens"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "adapter-ef-eos-r",
+      "kind": "accessory",
+      "accessoryKind": "adapter",
+      "name": "Adaptador EF-EOS R",
+      "mountId": null,
+      "features": [
+        "adapter-ef-rf"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/adapter-ef-eos-r.json",
+      "sha256": "efa291e2ff1a5df7658c0a961e9472e3e369c22d1477aa4063d3ecb532f0fae6",
+      "bytes": 1852,
+      "keywords": [
+        "adaptador",
+        "adapter",
+        "ef-eos",
+        "r"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "neewer-z2pro",
+      "kind": "accessory",
+      "accessoryKind": "flash",
+      "name": "Neewer Z2PRO-C",
+      "mountId": null,
+      "features": [
+        "flash"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/neewer-z2pro.json",
+      "sha256": "62fc436452a6b7625d45c95a16be9b714214e78f443558615ee0974ee120591c",
+      "bytes": 4391,
+      "keywords": [
+        "flash",
+        "neewer",
+        "z2pro-c"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "filtro-cpl",
+      "kind": "accessory",
+      "accessoryKind": "filter",
+      "name": "K&F Nano-Xcel CPL 77 mm",
+      "mountId": null,
+      "features": [
+        "cpl"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/filtro-cpl.json",
+      "sha256": "36553cadee4cc33e069e977b6cb255049f75d935a215dc3ca3ddda836b4921ee",
+      "bytes": 2563,
+      "keywords": [
+        "77",
+        "cpl",
+        "filter",
+        "k&f",
+        "mm",
+        "nano-xcel"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "filtro-blackmist",
+      "kind": "accessory",
+      "accessoryKind": "filter",
+      "name": "K&F Nano-Xcel Black Mist 1/4 77 mm",
+      "mountId": null,
+      "features": [
+        "mist"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/filtro-blackmist.json",
+      "sha256": "ede828683a4b67866296eea9cdf7d455cb960281f9a69d1e07a6c796195af7f9",
+      "bytes": 2329,
+      "keywords": [
+        "1",
+        "4",
+        "77",
+        "black",
+        "filter",
+        "k&f",
+        "mist",
+        "mm",
+        "nano-xcel"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "filtro-nd100000",
+      "kind": "accessory",
+      "accessoryKind": "filter",
+      "name": "K&F ND100000 solar 77 mm (ISO 12312-2)",
+      "mountId": null,
+      "features": [
+        "nd-solar"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/filtro-nd100000.json",
+      "sha256": "665a30db40290d7e7adda4a2de413c80099252452e9581f770945b7677b40003",
+      "bytes": 2405,
+      "keywords": [
+        "12312-2",
+        "77",
+        "filter",
+        "iso",
+        "k&f",
+        "mm",
+        "nd100000",
+        "solar"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "anillos-77",
+      "kind": "accessory",
+      "accessoryKind": "adapter",
+      "name": "Set K&F 18 anillos step-up/step-down",
+      "mountId": null,
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/anillos-77.json",
+      "sha256": "d303ee5266dee8235ac6b77404825ff5c965415b9bb95fc7cdfcef67d6abb0e6",
+      "bytes": 1728,
+      "keywords": [
+        "18",
+        "adapter",
+        "anillos",
+        "k&f",
+        "set",
+        "step-down",
+        "step-up"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "tripode-carbono",
+      "kind": "accessory",
+      "accessoryKind": "tripod",
+      "name": "Trípode K&F Concept carbono 162 cm",
+      "mountId": null,
+      "features": [
+        "tripod"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/tripode-carbono.json",
+      "sha256": "9e921257f25afcfaec35f3f88f713bc8446950c900e0c60a7cfbb34445384e6c",
+      "bytes": 2878,
+      "keywords": [
+        "162",
+        "carbono",
+        "cm",
+        "concept",
+        "k&f",
+        "tripod",
+        "trípode"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "nd-kit",
+      "kind": "accessory",
+      "accessoryKind": "filter",
+      "name": "Kit Neewer 77 mm ND2/ND4/ND8 (+UV, CPL, FLD)",
+      "mountId": null,
+      "features": [
+        "nd-weak"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/nd-kit.json",
+      "sha256": "38f5089c5e6c2c4fbfdd1fd7357f06be50221841239e3f386ae13986941a18db",
+      "bytes": 2447,
+      "keywords": [
+        "+uv",
+        "77",
+        "cpl",
+        "filter",
+        "fld",
+        "kit",
+        "mm",
+        "nd2",
+        "nd4",
+        "nd8",
+        "neewer"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "intervalometro-modelan",
+      "kind": "accessory",
+      "accessoryKind": "other",
+      "name": "Intervalómetro Modelan",
+      "mountId": null,
+      "features": [
+        "intervalometer",
+        "remote"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/intervalometro-modelan.json",
+      "sha256": "943e6f8ce07cae371b48f3363908de53eb8ba1b809ed4037c0e86103c0747ed6",
+      "bytes": 2369,
+      "keywords": [
+        "intervalómetro",
+        "modelan",
+        "other"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "godox-x3pro",
+      "kind": "accessory",
+      "accessoryKind": "other",
+      "name": "Disparador Godox X3PRO-C",
+      "mountId": null,
+      "features": [
+        "flash-trigger",
+        "remote"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/godox-x3pro.json",
+      "sha256": "da843ab37368c3856ad8a685c6139b66931cb583bcd32695fbf97a4e6c432b1e",
+      "bytes": 4427,
+      "keywords": [
+        "disparador",
+        "godox",
+        "other",
+        "x3pro-c"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "gimbal-scorp",
+      "kind": "accessory",
+      "accessoryKind": "other",
+      "name": "Gimbal FeiyuTech SCORP C2",
+      "mountId": null,
+      "features": [
+        "gimbal"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/gimbal-scorp.json",
+      "sha256": "74f161c88303465ebc658b0d09bb7a2958d47f24c1ffb0a94a2441be65e98375",
+      "bytes": 3601,
+      "keywords": [
+        "c2",
+        "feiyutech",
+        "gimbal",
+        "other",
+        "scorp"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "nomad-tracker",
+      "kind": "accessory",
+      "accessoryKind": "other",
+      "name": "Seguidor estelar Nomad",
+      "mountId": null,
+      "features": [
+        "tracker"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/nomad-tracker.json",
+      "sha256": "b156e07a1f4734b8527c60f59f80f1e1bfe895a156d95e1941a97855517015cb",
+      "bytes": 4018,
+      "keywords": [
+        "estelar",
+        "nomad",
+        "other",
+        "seguidor"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "extender-14",
+      "kind": "accessory",
+      "accessoryKind": "other",
+      "name": "Canon Extender EF 1.4x II",
+      "mountId": "canon-ef",
+      "features": [
+        "teleconverter"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/extender-14.json",
+      "sha256": "5ca5ccff9d820b3ead71f0bc7d6e18eaf12ec7ba1538d4f52c42ae6f2bc184df",
+      "bytes": 2818,
+      "keywords": [
+        "1.4x",
+        "canon",
+        "ef",
+        "extender",
+        "ii",
+        "other"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "filtro-cpl-67",
+      "kind": "accessory",
+      "accessoryKind": "filter",
+      "name": "K&F Nano-Xcel CPL 67 mm",
+      "mountId": null,
+      "features": [
+        "cpl"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/filtro-cpl-67.json",
+      "sha256": "f3c791b2b3278a44d5d3fb3cea828e0da0f9a1033ddb0738c973d8b133a1c471",
+      "bytes": 2494,
+      "keywords": [
+        "67",
+        "cpl",
+        "filter",
+        "k&f",
+        "mm",
+        "nano-xcel"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "filtro-nd100000-67",
+      "kind": "accessory",
+      "accessoryKind": "filter",
+      "name": "K&F ND100000 solar 67 mm (ISO 12312-2)",
+      "mountId": null,
+      "features": [
+        "nd-solar"
+      ],
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/filtro-nd100000-67.json",
+      "sha256": "c0a399741d4f7b1d9908dc68ab2538bc14d6e5e7daded5990ca5a51a06dc0b2a",
+      "bytes": 2420,
+      "keywords": [
+        "12312-2",
+        "67",
+        "filter",
+        "iso",
+        "k&f",
+        "mm",
+        "nd100000",
+        "solar"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "efs-18-55",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon EF-S 18-55mm f/3.5-5.6 (kit)",
+      "mountId": "canon-ef-s",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/efs-18-55.json",
+      "sha256": "32b9435b95028386b672724c3618cf1d01002e932022e1f00097a402548b48cb",
+      "bytes": 992,
+      "keywords": [
+        "18-55mm",
+        "3.5-5.6",
+        "canon",
+        "ef-s",
+        "f",
+        "kit",
+        "lens"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "efs-55-250",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon EF-S 55-250mm f/4-5.6 IS",
+      "mountId": "canon-ef-s",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/efs-55-250.json",
+      "sha256": "580482132fab517ffac53d587679d46b496280b981c780afca1aa9053736cd5c",
+      "bytes": 1265,
+      "keywords": [
+        "4-5.6",
+        "55-250mm",
+        "canon",
+        "ef-s",
+        "f",
+        "is",
+        "lens"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "efs-10-22",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon EF-S 10-22mm f/3.5-4.5 USM",
+      "mountId": "canon-ef-s",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/efs-10-22.json",
+      "sha256": "93712c6496d6b363520031cabad48a29ff1a5d0f6e92a8a788f548b000a8e55e",
+      "bytes": 1193,
+      "keywords": [
+        "10-22mm",
+        "3.5-4.5",
+        "canon",
+        "ef-s",
+        "f",
+        "lens",
+        "usm"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "ef-50-18-ii",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon EF 50mm f/1.8 II",
+      "mountId": "canon-ef",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/ef-50-18-ii.json",
+      "sha256": "4ab80d2a2dc4cd8b72bda7c10772fc7a0e0de7d470cf0e39274e5fb67b99bad2",
+      "bytes": 955,
+      "keywords": [
+        "1.8",
+        "50mm",
+        "canon",
+        "ef",
+        "f",
+        "ii",
+        "lens"
+      ],
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "ef-70-200-f4",
+      "kind": "accessory",
+      "accessoryKind": "lens",
+      "name": "Canon EF 70-200mm f/4L IS USM",
+      "mountId": "canon-ef",
+      "features": null,
+      "hasGuide": true,
+      "packVersion": 1,
+      "schemaVersion": 1,
+      "file": "packs/accessories/ef-70-200-f4.json",
+      "sha256": "fffbac4556b72da5ef4db0a8d9a7a94f6a5df1653be8b00c9e9f794879fdb651",
+      "bytes": 2232,
+      "keywords": [
+        "4l",
+        "70-200mm",
+        "canon",
+        "ef",
+        "f",
+        "is",
+        "lens",
+        "usm"
+      ],
+      "updatedAt": "2026-12-21"
+    }
+  ]
+}

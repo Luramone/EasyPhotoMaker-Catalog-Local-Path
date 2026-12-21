@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "adapter-ef-eos-r",
+  "packVersion": 1,
+  "accessory": {
+    "id": "adapter-ef-eos-r",
+    "kind": "adapter",
+    "name": "Adaptador EF-EOS R",
+    "details": "Necesario para el EF 70-200",
+    "features": [
+      "adapter-ef-rf"
+    ],
+    "adapterFrom": "canon-ef",
+    "adapterTo": "canon-rf",
+    "guide": {
+      "summary": "Adaptador de montura Canon EF-EOS R: permite usar objetivos EF y EF-S en la R7 con autofoco, estabilizador y comunicación completos, sin perder luz ni cambiar la focal.",
+      "setup": [
+        "Cámara apagada. Alinea el punto rojo del adaptador con el de la cámara y gira hasta el clic; luego el objetivo EF (punto rojo) o EF-S (punto blanco) en el adaptador.",
+        "Guárdalo con sus dos tapas: el polvo en el interior acaba en el sensor."
+      ],
+      "inUse": [
+        "Con EF-S (18-55, 55-250, 10-22) la R7 trabaja igual que la 2000D: eq. ×1,6.",
+        "El extensor 1.4x va ENTRE objetivo y adaptador, nunca entre adaptador y cámara.",
+        "Si una foto sale sin datos de objetivo o el AF falla, limpia los contactos dorados con un paño seco."
+      ],
+      "sceneTips": [],
+      "cautions": [
+        "Los objetivos EF pesados (70-200 f/2.8) cuelgan del adaptador: sujeta siempre por el objetivo, no por la cámara."
+      ],
+      "specs": [
+        "EF/EF-S → RF · sin elementos ópticos · 110 g"
+      ],
+      "sources": [
+        {
+          "title": "Canon Mount Adapter EF-EOS R (web Canon)",
+          "url": "https://www.canon-europe.com/lenses/mount-adapter-ef-eos-r/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Canon Mount Adapter EF-EOS R (web Canon)",
+      "url": "https://www.canon-europe.com/lenses/mount-adapter-ef-eos-r/"
+    }
+  ]
+}

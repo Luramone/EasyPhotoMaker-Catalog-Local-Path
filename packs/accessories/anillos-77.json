@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "anillos-77",
+  "packVersion": 1,
+  "accessory": {
+    "id": "anillos-77",
+    "kind": "adapter",
+    "name": "Set K&F 18 anillos step-up/step-down",
+    "details": "Para montar filtros de 77 y 67 mm en cualquier rosca (43, 55, 67, 77)",
+    "guide": {
+      "summary": "Juego de 18 anillos adaptadores step-up/step-down que permiten usar tus filtros de 77 mm en objetivos de rosca menor (43, 55, 67 mm) y viceversa.",
+      "setup": [
+        "Regla: filtro MÁS GRANDE que la rosca del objetivo (step-up) nunca viñetea; step-down (filtro más pequeño) sí, evítalo en angulares.",
+        "Combinaciones útiles: RF 16/RF 50 (43) → 43-77 o 43-67 · Sigma 18-50 (55) → 55-77 · Sigma 10-18 y EF 70-200 f/4 (67) → 67-77."
+      ],
+      "inUse": [
+        "Con el anillo puesto el parasol original ya no encaja: usa un parasol de rosca o protege con la mano.",
+        "Aprieta solo con los dedos; si se atasca, el anillo se saca con una goma de fregadero haciendo presión.",
+        "Deja un 55→77 montado permanentemente en el Sigma 18-50 con tapa de 77: ahorras tiempo."
+      ],
+      "sceneTips": [],
+      "cautions": [
+        "Un step-down en el Sigma 10-18 tapa las esquinas: solo step-up."
+      ],
+      "specs": [
+        "18 anillos · aluminio · 37–82 mm"
+      ],
+      "sources": [
+        {
+          "title": "K&F Concept — anillos adaptadores (web oficial)",
+          "url": "https://www.kentfaith.com/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "K&F Concept — anillos adaptadores (web oficial)",
+      "url": "https://www.kentfaith.com/"
+    }
+  ]
+}

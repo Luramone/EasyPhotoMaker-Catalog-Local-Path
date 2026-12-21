@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "ef-70-200-f4",
+  "packVersion": 1,
+  "accessory": {
+    "id": "ef-70-200-f4",
+    "kind": "lens",
+    "name": "Canon EF 70-200mm f/4L IS USM",
+    "details": "Serie L, f/4 constante, sellado, con estabilizador IS",
+    "focalMin": 70,
+    "focalMax": 200,
+    "maxAperture": 4.0,
+    "mountId": "canon-ef",
+    "needsAdapter": true,
+    "filterThread": 67,
+    "guide": {
+      "summary": "Teleobjetivo L ligero (760 g) f/4 constante con estabilizador, de tu equipo 2000D. En la R7 funciona con el adaptador EF-EOS R y equivale a 112–320 mm; es la opción de viaje cuando el f/2.8 pesa demasiado.",
+      "setup": [
+        "En la R7: adaptador EF-EOS R. En la 2000D: directo.",
+        "Interruptores AF/MF, límite 1,2 m–∞ / 3 m–∞, STABILIZER ON, MODE 1/2.",
+        "Parasol ET-74."
+      ],
+      "inUse": [
+        "Nítido ya a f/4; f/5.6 óptimo. Con Extender 1.4x: 98–280 mm f/5.6.",
+        "IS de unos 4 pasos: 1/60 a 200 mm con sujeto quieto es viable.",
+        "Fondos menos fundidos que el f/2.8: compénsalo alejando el fondo y usando 200 mm."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "viajes",
+            "paisaje-dia"
+          ],
+          "tip": "Para comprimir montañas o detalles de arquitectura lejana: 135–200 mm, f/8, IS ON."
+        },
+        {
+          "categories": [
+            "accion"
+          ],
+          "tip": "Necesita luz: a f/4 sube ISO a 3200–6400 antes de bajar de 1/500."
+        }
+      ],
+      "cautions": [
+        "Rosca 67 mm: usa tu CPL y ND solar de 67 mm o el anillo 67→77 para los filtros de 77."
+      ],
+      "specs": [
+        "EF · 70–200 mm f/4–32 · enfoque mín. 1,2 m · IS · USM · filtro 67 mm · 760 g"
+      ],
+      "sources": [
+        {
+          "title": "Canon EF 70-200mm f/4L IS USM (soporte Canon)",
+          "url": "https://www.usa.canon.com/support/p/ef-70-200mm-f-4l-is-usm"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Canon EF 70-200mm f/4L IS USM (soporte Canon)",
+      "url": "https://www.usa.canon.com/support/p/ef-70-200mm-f-4l-is-usm"
+    }
+  ]
+}

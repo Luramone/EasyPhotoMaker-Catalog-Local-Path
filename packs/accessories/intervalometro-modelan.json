@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "intervalometro-modelan",
+  "packVersion": 1,
+  "accessory": {
+    "id": "intervalometro-modelan",
+    "kind": "other",
+    "name": "Intervalómetro Modelan",
+    "details": "Disparador por cable con intervalos y Bulb largo",
+    "features": [
+      "intervalometer",
+      "remote"
+    ],
+    "guide": {
+      "summary": "Disparador remoto con intervalómetro por cable: dispara sin tocar la cámara, mantiene el obturador en BULB el tiempo que programes y encadena series (time-lapse, apilados de astro, estelas).",
+      "setup": [
+        "Conecta al puerto remoto de la R7 (E3, jack 2,5 mm) con la cámara apagada.",
+        "Ajustes: DELAY (retardo inicial), LONG (duración de cada toma en BULB), INTVL (intervalo entre tomas), N (número de tomas, -- = infinito).",
+        "Pon la cámara en M con velocidad en BULB si quieres que LONG mande; si usas una velocidad normal, deja LONG en 0 y el intervalo mayor que la exposición + 1 s."
+      ],
+      "inUse": [
+        "Estelas de estrellas: BULB, LONG 30 s, INTVL 1 s, N infinito, 1–2 h; apila después.",
+        "Time-lapse: cámara en M con todo fijo (enfoque MF, balance fijo), INTVL 2–10 s según la escena.",
+        "Astro con el Nomad: LONG 90–120 s, INTVL 3 s, N 10–20.",
+        "El botón grande sirve de disparador normal: medio recorrido enfoca, fondo dispara, deslízalo para bloqueo BULB manual."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "estelas",
+            "via-lactea",
+            "seguidor"
+          ],
+          "tip": "Serie larga: desactiva la reducción de ruido de larga exposición en la R7 (dobla el tiempo entre tomas) y lleva batería de sobra."
+        },
+        {
+          "sceneIds": [
+            "fuegos",
+            "rayos"
+          ],
+          "tip": "BULB manual con el deslizador: abre al oír el disparo, cierra tras la explosión (2–6 s)."
+        }
+      ],
+      "cautions": [
+        "Pilas AAA: lleva repuesto; sin pilas no dispara.",
+        "El cable es el punto débil: no tires de él para mover la cámara."
+      ],
+      "specs": [
+        "Cable E3 (2,5 mm) · retardo, exposición, intervalo y nº de tomas programables · BULB"
+      ],
+      "sources": [],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": []
+}

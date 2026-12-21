@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "gimbal-scorp",
+  "packVersion": 1,
+  "accessory": {
+    "id": "gimbal-scorp",
+    "kind": "other",
+    "name": "Gimbal FeiyuTech SCORP C2",
+    "details": "Carga 3,5 kg. IS digital desactivado al grabar",
+    "features": [
+      "gimbal"
+    ],
+    "guide": {
+      "summary": "Estabilizador de 3 ejes para vídeo con cámara (carga máx. 3,5 kg, batería 4500 mAh hasta 14 h). Suaviza el movimiento al caminar y permite paneos y travellings limpios; se controla con joystick, modos de seguimiento y la app Feiyu SCORP.",
+      "setup": [
+        "Prepara la cámara tal como vas a grabar (objetivo, filtro, tapa quitada, pantalla abierta) ANTES de equilibrar: cualquier cambio desequilibra.",
+        "Equilibra con el gimbal apagado, eje a eje: 1) tilt (inclinación): la cámara debe quedarse quieta mirando al frente y también apuntando arriba; 2) roll (balanceo): nivelada de lado; 3) pan (giro): no debe caer al inclinar el gimbal. Bloquea los seguros de cada eje mientras ajustas el siguiente.",
+        "Conecta el cable USB-C de control a la cámara para grabar y enfocar desde el gimbal (la Magic Wheel puede hacer de follow focus / zoom).",
+        "Enciende: la pantalla OLED muestra modo y batería. Doble pulsación de F1 para pasar a vertical nativo (Reels/TikTok)."
+      ],
+      "inUse": [
+        "Modo Pan Follow (PF) para caminar y seguir a alguien de lado; Pan-Tilt Follow para subir/bajar con suavidad; Lock (todo fijo) para travellings rectos; FPV para giros dinámicos.",
+        "Camina con las rodillas flexionadas y pasos cortos («paso ninja»); el gimbal no elimina el bote vertical de tu cuerpo.",
+        "Velocidad de obturación para vídeo: el doble de los fps (1/50 a 25 fps). A pleno sol hace falta ND (tu kit ND2/4/8).",
+        "AI Tracking 4.0: gestos (palma abierta = grabar; OK = seguimiento facial) para grabarte solo.",
+        "Trayectoria A/B: memoriza dos posiciones y el gimbal se mueve entre ellas con velocidad y pausa ajustables: ideal para time-lapse con movimiento desde la app."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "video"
+          ],
+          "tip": "R7 en modo vídeo, 25 fps y 1/50 s, AF Servo con detección de personas, IS del objetivo activado. Sigma 18-50 a 18–24 mm es la focal más estable."
+        },
+        {
+          "sceneIds": [
+            "viajes",
+            "calle"
+          ],
+          "tip": "Un plano caminando de 10–15 s en PF a 18 mm da más que diez planos cortos; graba también planos fijos para montar."
+        }
+      ],
+      "cautions": [
+        "No fuerces los motores a mano con el gimbal encendido.",
+        "Con el EF 70-200 f/2.8 (1,5 kg + adaptador) estás cerca del límite de carga y el brazo largo se desequilibra: úsalo solo para planos fijos y con soporte de objetivo.",
+        "Protege de la lluvia: no es estanco."
+      ],
+      "specs": [
+        "Carga máx. 3,5 kg · peso 1,32 kg · batería 4500 mAh hasta 14 h",
+        "Tilt +120°/−200° · roll +75°/−245° · pan 360°",
+        "Vertical nativo · AI Tracking 4.0 · app Feiyu SCORP (time-lapse, panorámica, rotación automática)"
+      ],
+      "sources": [
+        {
+          "title": "Feiyu SCORP-C 2 (página oficial)",
+          "url": "https://www.feiyu-tech.com/feiyu-scorp-c-2/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Feiyu SCORP-C 2 (página oficial)",
+      "url": "https://www.feiyu-tech.com/feiyu-scorp-c-2/"
+    }
+  ]
+}

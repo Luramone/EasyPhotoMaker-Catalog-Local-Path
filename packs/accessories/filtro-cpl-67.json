@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "filtro-cpl-67",
+  "packVersion": 1,
+  "accessory": {
+    "id": "filtro-cpl-67",
+    "kind": "filter",
+    "name": "K&F Nano-Xcel CPL 67 mm",
+    "details": "Directo en el Sigma 10-18, sin anillo",
+    "features": [
+      "cpl"
+    ],
+    "guide": {
+      "summary": "Polarizador circular de 77 mm: elimina reflejos en agua, cristal y hojas, y oscurece el cielo azul para que las nubes destaquen. Su efecto se regula girando el aro frontal y depende del ángulo con el sol (máximo a 90°).",
+      "setup": [
+        "Va directo en el Sigma 10-18 y en el EF 70-200 f/4 (rosca 67 mm).",
+        "Gira el aro mientras miras la pantalla hasta que el reflejo desaparezca o el cielo se oscurezca lo que quieras."
+      ],
+      "inUse": [
+        "Cuesta 1–2 pasos de luz: la cámara lo compensa, pero vigila la velocidad a pulso.",
+        "Con grandes angulares el cielo sale desigual (banda oscura): a 10–14 mm reduce el efecto o no lo uses.",
+        "Quítalo de noche, en interiores y para astro: solo resta luz.",
+        "No combina bien con el parasol de pétalos si necesitas girarlo: gíralo antes de poner el parasol."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "paisaje-dia",
+            "agua-sedosa",
+            "costa"
+          ],
+          "tip": "Sol a tu izquierda o derecha (90°): máximo contraste de cielo y agua sin reflejos."
+        },
+        {
+          "sceneIds": [
+            "flores",
+            "bosque"
+          ],
+          "tip": "Quita el brillo de las hojas mojadas: los verdes salen saturados."
+        },
+        {
+          "sceneIds": [
+            "arquitectura"
+          ],
+          "tip": "Elimina reflejos de ventanas y escaparates; gira hasta ver el interior."
+        }
+      ],
+      "cautions": [
+        "No lo uses como filtro solar: no protege ni la vista ni el sensor.",
+        "Límpialo con pera de aire y paño de microfibra; el revestimiento Nano se raya con papel."
+      ],
+      "specs": [
+        "67 mm · revestimiento Nano-Xcel · −1 a −2 EV"
+      ],
+      "sources": [
+        {
+          "title": "K&F Concept — filtros Nano-X CPL (web oficial)",
+          "url": "https://www.kentfaith.com/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "K&F Concept — filtros Nano-X CPL (web oficial)",
+      "url": "https://www.kentfaith.com/"
+    }
+  ]
+}

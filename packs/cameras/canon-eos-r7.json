@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 2,
+  "packId": "canon-eos-r7",
+  "packVersion": 1,
+  "camera": {
+    "id": "canon-eos-r7",
+    "brand": "Canon",
+    "model": "EOS R7",
+    "controlModel": "interchangeableLens",
+    "mount": {
+      "id": "canon-rf",
+      "acceptsNative": [
+        "canon-rf",
+        "canon-rf-s"
+      ],
+      "displayName": "RF (RF y RF-S directos; EF/EF-S con adaptador EF-EOS R)"
+    },
+    "sensor": {
+      "format": "aps-c",
+      "type": "APS-C CMOS",
+      "megapixels": 32.5,
+      "cropFactor": 1.6,
+      "pixelPitchMicrons": 3.2
+    },
+    "iso": {
+      "base": 100,
+      "normalMin": 100,
+      "normalMax": 32000,
+      "expandedMax": 51200,
+      "preferredMax": 6400
+    },
+    "exposureModes": [
+      {
+        "semanticId": "sceneIntelligentAuto",
+        "deviceLabel": "A+",
+        "name": "Escena inteligente automática",
+        "use": "La cámara decide todo. Para empezar, poco control."
+      },
+      {
+        "semanticId": "flexiblePriority",
+        "deviceLabel": "Fv",
+        "name": "Prioridad flexible",
+        "use": "Fijas lo que quieras (velocidad, diafragma, ISO) y dejas el resto en AUTO. P, Tv, Av y M en uno."
+      },
+      {
+        "semanticId": "program",
+        "deviceLabel": "P",
+        "name": "Programa",
+        "use": "La cámara fija velocidad y diafragma; tú el resto."
+      },
+      {
+        "semanticId": "shutterPriority",
+        "deviceLabel": "Tv",
+        "name": "Prioridad a la velocidad",
+        "use": "Fijas la velocidad. Para congelar o mostrar movimiento."
+      },
+      {
+        "semanticId": "aperturePriority",
+        "deviceLabel": "Av",
+        "name": "Prioridad al diafragma",
+        "use": "Fijas la apertura. El más usado en foto general: controlas la profundidad de campo."
+      },
+      {
+        "semanticId": "manual",
+        "deviceLabel": "M",
+        "name": "Manual",
+        "use": "Control total. Con ISO Auto sigue siendo cómodo."
+      },
+      {
+        "semanticId": "bulb",
+        "deviceLabel": "B",
+        "name": "Bulb",
+        "use": "Exposiciones largas manuales. Astro y larga exposición."
+      },
+      {
+        "semanticId": "custom1",
+        "deviceLabel": "C1",
+        "name": "Personalizado 1",
+        "use": "Configuración completa memorizada, recuperable al instante."
+      },
+      {
+        "semanticId": "custom2",
+        "deviceLabel": "C2",
+        "name": "Personalizado 2",
+        "use": "Configuración completa memorizada, recuperable al instante."
+      },
+      {
+        "semanticId": "custom3",
+        "deviceLabel": "C3",
+        "name": "Personalizado 3",
+        "use": "Configuración completa memorizada, recuperable al instante."
+      }
+    ],
+    "shutterModes": [
+      {
+        "id": "mechanical",
+        "name": "Mecánico",
+        "flashSupported": true,
+        "flashSyncSeconds": 0.004,
+        "fastestSeconds": 0.000125,
+        "maxBurstFps": 15
+      },
+      {
+        "id": "electronicFirstCurtain",
+        "name": "Primera cortinilla electrónica",
+        "flashSupported": true,
+        "flashSyncSeconds": 0.003125,
+        "fastestSeconds": 0.000125,
+        "maxBurstFps": 15
+      },
+      {
+        "id": "electronic",
+        "name": "Electrónico",
+        "flashSupported": false,
+        "fastestSeconds": 6.25e-05,
+        "maxBurstFps": 30
+      }
+    ],
+    "af": {
+      "operations": [
+        "single",
+        "continuous",
+        "manual"
+      ],
+      "subjectDetection": [
+        "people",
+        "animals",
+        "vehicles"
+      ],
+      "labels": {
+        "single": "One-Shot",
+        "continuous": "Servo",
+        "manual": "MF"
+      }
+    },
+    "meteringModes": [
+      "evaluative",
+      "partial",
+      "spot",
+      "centerWeighted"
+    ],
+    "stabilization": {
+      "body": true,
+      "ratedStops": 7,
+      "coordinatedStops": 8,
+      "note": "IBIS; desactívalo en trípode"
+    },
+    "video": {
+      "summary": "4K hasta 60p (con recorte) · 4K 30p sin recorte · FHD hasta 120p"
+    },
+    "storage": "Doble ranura SD UHS-II",
+    "battery": "LP-E6NH (compatible LP-E6N / LP-E6)",
+    "notes": [
+      "Regla de velocidad mínima a mano: ≥ 1/(focal equivalente).",
+      "ISO Auto con límite: fija tope de ISO y velocidad mínima en Av y M.",
+      "Por encima de 1/250 s con flash se activa HSS (pierde potencia).",
+      "El ruido se nota antes que en full-frame: trabaja bien hasta ISO 3200–6400.",
+      "En trípode: desactiva IBIS e IS del objetivo (la R7 no siempre detecta el trípode) y usa temporizador de 2 s o disparador remoto."
+    ],
+    "warnings": [
+      "El filtro ND100000 es EXCLUSIVAMENTE para sol y eclipses. Nunca fotografíes el sol sin él, y encuadra siempre con Live View, nunca por el visor.",
+      "Los presets son puntos de partida: revisa siempre el histograma y ajusta a la luz real."
+    ],
+    "studyGuide": {
+      "title": "Guía de estudio — Canon EOS R7",
+      "intro": "Resumen operativo del manual, organizado por bloques para memorizar y dominar la cámara. Prioriza lo que de verdad usarás a diario; los apartados marcados con ★ son los que más rendimiento te darán.\n\n---",
+      "sections": [
+        {
+          "title": "1. Ficha rápida (lo esencial que conviene saber de memoria)",
+          "body": "**Sensor:** APS-C CMOS de 32,5 MP. **Factor de recorte 1,6x** (un 50 mm \"ve\" como un 80 mm equivalente; tu 70-200 mm se comporta como 112-320 mm).\n- **Procesador:** DIGIC X.\n- **Montura:** RF. Admite objetivos **RF y RF-S** directamente, y **EF / EF-S mediante adaptador** EF-EOS R (necesario para tu 70-200 f/4L).\n- **Enfoque:** Dual Pixel CMOS AF II con detección de sujeto (personas, animales, vehículos).\n- **Ráfaga:** hasta **15 fps** con obturador mecánico y **30 fps** con obturador electrónico.\n- **Estabilización:** IBIS en el cuerpo, hasta 7 pasos (8 con objetivos con IS coordinado).\n- **Vídeo:** 4K hasta 60p, Full HD hasta 120p.\n- **Tarjetas:** **doble ranura SD UHS-II**.\n- **Batería:** LP-E6NH (compatible con LP-E6N / LP-E6, con menos autonomía).\n- **ISO fotos:** 100–32000 (ampliable a 51200)."
+        },
+        {
+          "title": "2. Cuerpo y controles físicos ★",
+          "body": "La R7 tiene una disposición peculiar que conviene interiorizar porque es distinta a otras Canon:\n\n- **Dial de modos (arriba izquierda):** selección del modo de disparo (ver bloque 3).\n- **Rueda principal (índice, junto al disparador):** ajuste rápido del parámetro principal.\n- **Rueda de control trasera + multicontrolador (joystick) integrados:** la R7 combina una **rueda giratoria alrededor del joystick** en la esquina superior derecha trasera. La rueda ajusta un segundo parámetro; el joystick central mueve el punto de AF.\n- **Botón M-Fn (multifunción):** acceso rápido a ISO, modo AF, balance de blancos, etc. Se pulsa y se gira una rueda para cambiar valores.\n- **Botón AF-ON:** activa el enfoque de forma independiente al disparador (clave para *back-button focus*, ver 5.6).\n- **Botón Q / SET:** abre el **menú rápido (Quick Control)**, la pantalla más usada para cambiar ajustes sin entrar al menú completo.\n- **Interruptor de foto/vídeo:** cambia entre modos foto y grabación de vídeo.\n- **Pantalla táctil abatible y orientable (vari-angle):** táctil para menús, selección de punto AF y disparo.\n- **Visor electrónico (EVF):** 2,36 M puntos; útil poner refresco alto para acción.\n\nConsejo de estudio: dedica una sesión solo a localizar y accionar cada control a ciegas. El dominio muscular de M-Fn, joystick y rueda trasera es lo que marca la diferencia en campo."
+        },
+        {
+          "title": "3. Dial de modos (modos de disparo)",
+          "body": "**A+ (Escena inteligente automática):** la cámara decide todo. Útil para empezar, poco control.\n- **Fv (Prioridad flexible):** el modo estrella de Canon reciente. Controlas de forma independiente velocidad, diafragma, ISO y compensación, y dejas en **AUTO** los que no quieras fijar. Es como tener P, Tv, Av y M en un solo modo.\n- **P (Programa):** la cámara fija velocidad y diafragma; tú ajustas ISO, compensación, etc.\n- **Tv (Prioridad a la velocidad):** tú fijas la velocidad de obturación; la cámara calcula el diafragma. Para congelar o mostrar movimiento.\n- **Av (Prioridad al diafragma):** tú fijas la apertura; la cámara calcula la velocidad. **El más usado en foto general** por control de profundidad de campo.\n- **M (Manual):** control total de velocidad y diafragma. Con ISO Auto sigue siendo cómodo.\n- **B (Bulb):** exposiciones largas manuales (el obturador permanece abierto mientras pulsas). Astro, larga exposición.\n- **C1 / C2 / C3 (modos personalizados):** memorizas configuraciones completas y las recuperas al instante (ver bloque 12). ★ Imprescindible dominarlos."
+        },
+        {
+          "title": "4. Exposición: el triángulo en la R7",
+          "body": "**Diafragma (apertura):** controla luz y profundidad de campo. Números bajos (f/2.8) = más luz y fondo desenfocado.\n- **Velocidad de obturación:** controla luz y congelación de movimiento. Regla orientativa para foto a mano: velocidad ≥ 1/(distancia focal equivalente).\n- **ISO:** sensibilidad. Súbelo solo lo necesario. En la R7, por su sensor APS-C denso, el ruido se nota antes que en full-frame; suele trabajarse bien hasta ISO 3200–6400.\n- **ISO Auto con límite:** puedes fijar el **tope máximo de ISO** y una **velocidad mínima** para que la cámara no baje demasiado. Muy recomendable en Av y M.\n- **Compensación de exposición:** rueda o botón dedicado. En Fv/P/Tv/Av desplaza la lectura ±.\n- **Medición:** Evaluativa (por defecto, general), Parcial, Puntual y Promediada con preponderancia central. Para retrato a contraluz o escenas difíciles, la puntual da control fino.\n- **Bloqueo AE (botón ✳):** fija la exposición para recomponer."
+        },
+        {
+          "title": "5. Sistema de enfoque (AF) — el corazón de la R7 ★★",
+          "body": "Es la función que más rendimiento te dará. Estúdiala a fondo.\n\n\n**5.1 Operación de AF**\n- **AF disparo único (One-Shot):** enfoca y bloquea. Para sujetos quietos.\n- **AF Servo:** enfoque continuo que sigue al sujeto mientras mantienes el disparador/AF-ON. Para acción, fauna, niños.\n- **AF AI Focus / automático:** conmuta entre los dos según detecte movimiento.\n\n\n**5.2 Áreas de AF (zona de enfoque)**\n- **AF puntual:** punto muy pequeño, máxima precisión.\n- **AF 1 punto:** el más preciso de uso general.\n- **AF expandido (+ / rodeando):** un punto con ayudantes alrededor.\n- **AF zona flexible 1/2/3:** zonas de tamaño ajustable; buen equilibrio para sujetos en movimiento.\n- **AF automático (área completa):** la cámara elige entre las 651 zonas; ideal combinado con detección de sujeto.\n\n\n**5.3 Detección de sujeto ★**\n- **Sujeto a detectar:** Personas / Animales (perros, gatos, aves, caballos) / Vehículos (coches, motos de competición) / Automático / Desactivado.\n- **Detección de ojos:** activa/derecha/izquierda/automática. En personas y animales prioriza el ojo.\n- Con área \"AF automático\" + detección activada, la cámara localiza y sigue al sujeto por todo el encuadre. Es la configuración reina para fauna y acción.\n\n\n**5.4 Seguimiento**\n- **Seguimiento de sujeto (tracking):** cuando está activo, un marco sigue al sujeto; puedes iniciar el seguimiento tocando la pantalla o con el joystick.\n\n\n**5.5 Ajustes finos útiles**\n- **Sensibilidad de seguimiento en Servo** y **aceleración/deceleración:** ajustan cómo reacciona el AF a obstáculos o cambios bruscos de velocidad. Para deporte/fauna conviene conocerlos.\n- **Punto AF orientable:** puedes memorizar posiciones de punto distintas para horizontal y vertical.\n\n\n**5.6 Back-button focus (recomendado)**\nSeparar el enfoque del disparador: asigna el AF al botón **AF-ON** y quita el enfoque del disparador (medio recorrido solo mide). Ganas control total: enfocas cuando quieres y disparas cuando quieres. Se configura en el menú de controles personalizados (bloque 11)."
+        },
+        {
+          "title": "6. Modos de avance (drive) y ráfaga ★",
+          "body": "**Disparo único.**\n- **Ráfaga alta (H+):** hasta 15 fps mecánico / 30 fps electrónico.\n- **Ráfaga baja.**\n- **Temporizador:** 10 s / 2 s.\n- **Modo ráfaga RAW con pre-disparo:** ★ graba un búfer de imágenes RAW y captura **~0,5 s ANTES** de pulsar del todo el disparador. Espectacular para el instante decisivo (ave que alza el vuelo, salpicaduras, etc.).\n- **Obturador electrónico:** silencioso y rápido, pero cuidado con el *rolling shutter* (deformación) en sujetos muy rápidos o con luces LED parpadeantes."
+        },
+        {
+          "title": "7. Estabilización de imagen (IBIS)",
+          "body": "Estabilización en el cuerpo de hasta 7 pasos; con objetivos RF con IS coordinado, hasta 8.\n- **Con objetivos EF/EF-S estabilizados** (como tu 70-200 f/4L IS), IBIS y el IS del objetivo trabajan combinados.\n- En vídeo existe además el **IS digital de vídeo** (recorta algo de encuadre a cambio de más estabilidad); útil grabando a mano, prescindible con gimbal."
+        },
+        {
+          "title": "8. Calidad de imagen y formatos",
+          "body": "**RAW / C-RAW:** RAW completo o RAW comprimido (C-RAW, menor tamaño con calidad casi idéntica). Para máxima flexibilidad de edición, dispara en RAW.\n- **JPEG / HEIF:** con distintos tamaños y compresiones. HEIF permite HDR PQ (más rango dinámico, requiere flujo compatible).\n- **RAW + JPEG:** guarda ambos simultáneamente.\n- **Relación de aspecto:** 3:2 (nativa), 4:3, 16:9, 1:1."
+        },
+        {
+          "title": "9. Color, balance de blancos y estilos",
+          "body": "**Balance de blancos:** Auto (ambiente/blanco prioritario), Luz día, Sombra, Nublado, Tungsteno, Fluorescente, Flash, Personalizado y por temperatura de color (K).\n- **Estilos de imagen (Picture Style):** Auto, Estándar, Retrato, Paisaje, Detalle fino, Neutro, Fiel, Monocromo y definibles por el usuario. Afectan a nitidez, contraste y saturación (en JPEG/vídeo; en RAW son reversibles).\n- **Auto Lighting Optimizer:** aclara sombras y controla altas luces automáticamente.\n- **Prioridad de tonos de altas luces (D+):** protege reventones en altas luces; útil en escenas de alto contraste."
+        },
+        {
+          "title": "10. Vídeo ★",
+          "body": "**Resoluciones:** 4K UHD hasta 60p, Full HD hasta 120p (cámara lenta). El 4K 30p es sobremuestreado (más detalle); el 4K 60p aplica un pequeño recorte adicional.\n- **Modos de exposición en vídeo:** automático o manual (recomendable manual para control constante).\n- **Regla de la velocidad en vídeo:** velocidad ≈ el doble de los fps (180°). Para 25p → 1/50; para 50p → 1/100. Si sobra luz, usa **filtro ND** para mantener esa velocidad.\n- **Perfiles:** Canon Log 3 disponible para máximo rango dinámico y etalonaje posterior (requiere exposición cuidadosa y corrección de color en edición).\n- **Audio:** entrada de micrófono y salida de auriculares; niveles ajustables manualmente.\n- **IS digital de vídeo:** ver bloque 7.\n- **Recomendación con tu flujo (Final Cut Pro):** graba en la mayor calidad práctica que edites con soltura; si usas Canon Log 3, aplica una LUT de conversión o corrige manualmente. Con el gimbal, desactiva el IS digital para evitar artefactos."
+        },
+        {
+          "title": "11. Menús, personalización y controles ★",
+          "body": "**Estructura del menú:** pestañas por color — Disparo (rojo), AF (violeta), Reproducción, Ajustes/red (amarillo), Funciones personalizadas (naranja), **Mi menú** (verde).\n- **Mi menú:** ★ crea tus propias pestañas con los ajustes que más tocas. Ahorra muchísimo tiempo.\n- **Controles personalizados:** reasigna botones (AF-ON, ✳, M-Fn, botón de grabación, botones del objetivo...). Aquí configuras el back-button focus y accesos directos.\n- **Menú rápido (Q):** personalizable; deja a mano ISO, WB, modo AF, calidad, etc.\n- **Funciones personalizadas (C.Fn):** comportamiento de dials, seguridad de exposición, etc."
+        },
+        {
+          "title": "12. Modos personalizados C1 / C2 / C3 ★",
+          "body": "Permiten guardar una configuración completa (modo, AF, ISO, drive, etc.) y recuperarla girando el dial. Idea de reparto según tu equipo y usos:\n\n- **C1 — Fauna / acción:** M o Av, ISO Auto con tope, AF Servo, área AF automático + detección de animal, ojo automático, ráfaga alta. Ideal con el 70-200 (equiv. 112-320 mm).\n- **C2 — Foto general / viaje:** Av, One-Shot o Servo, punto/zona flexible, ráfaga baja. Con Sigma 18-50 f/2.8.\n- **C3 — Paisaje / gran angular:** Av a f/8-f/11, ISO 100, disparo único, trípode. Con Sigma 10-18 f/2.8.\n\nPara grabar: configura todo como quieras y ve a **Ajustes → Modo de disparo personalizado (C1-C3) → Registrar ajustes**."
+        },
+        {
+          "title": "13. Funciones avanzadas útiles",
+          "body": "**Bracketing de enfoque (focus bracketing):** dispara una serie variando el foco para apilar (macro, paisaje con máxima nitidez). La R7 puede además hacer el apilado interno en algunos casos.\n- **Bracketing de exposición (AEB):** serie de tomas a distintas exposiciones para HDR.\n- **Modo HDR** y **exposición múltiple** en cámara.\n- **Temporizador de intervalos (intervalómetro):** para *time-lapse*.\n- **Asistente de barrido (panning):** ayuda a lograr barridos con sujeto nítido y fondo movido.\n- **Reducción de ruido en exposiciones largas** y **de ISO alto.**\n- **Anti-parpadeo (anti-flicker):** sincroniza el disparo con luces artificiales que parpadean (polideportivos, LED) para evitar bandas y exposiciones desiguales."
+        },
+        {
+          "title": "14. Doble tarjeta SD",
+          "body": "Opciones de uso de las dos ranuras:\n- **Grabación estándar:** llena una y pasa a la otra.\n- **Grabación automática:** salta a la segunda al llenarse la primera.\n- **Grabación en ambas (backup):** copia idéntica en las dos — seguridad frente a fallo de tarjeta.\n- **RAW en una / JPEG en otra**, o **fotos en una / vídeo en otra.**\n\nRecomendación: usa SD UHS-II en ambas ranuras (necesario para ráfaga sostenida y vídeo de alta tasa)."
+        },
+        {
+          "title": "15. Práctica y mantenimiento",
+          "body": "**Limpieza del sensor:** automática al encender/apagar; opción de limpieza manual en menú.\n- **Batería:** lleva repuesto; el EVF y IBIS consumen. Puedes ver el estado de la batería en el menú.\n- **Firmware:** mantenlo actualizado (mejora AF y estabilidad); se actualiza vía tarjeta desde el sitio de Canon.\n- **Sellado:** resistente al polvo y la humedad, pero no sumergible; protege las conexiones."
+        },
+        {
+          "title": "16. Configuraciones de partida recomendadas",
+          "body": "**Para foto de acción/fauna (tu punto fuerte con el 70-200):**\n- Modo: Av o M con ISO Auto (tope 6400).\n- AF: Servo + área AF automático + detección de animal/automático + ojo automático.\n- Drive: ráfaga alta (o RAW burst con pre-disparo para el instante clave).\n- Velocidad mínima: 1/1000 o superior para aves en vuelo.\n\n**Para foto general/viaje:**\n- Modo: Av, f/4-f/5.6, ISO Auto (tope 3200).\n- AF: One-Shot o Servo + zona flexible.\n- Drive: único o ráfaga baja.\n\n**Para paisaje:**\n- Modo: Av, f/8-f/11, ISO 100, trípode.\n- AF: único, 1 punto; o bracketing de enfoque.\n- Estabilización desactivada en trípode.\n\n**Para vídeo a mano:**\n- Manual, velocidad = 2× fps, filtro ND si sobra luz.\n- IS digital activado (o desactivado con gimbal)."
+        },
+        {
+          "title": "17. Plan de estudio sugerido",
+          "body": "1. **Sesión 1 — Controles físicos:** localiza cada botón y dial a ciegas (bloque 2).\n2. **Sesión 2 — Modos y exposición:** practica Av, Tv, M y Fv en casa (bloques 3-4).\n3. **Sesión 3 — AF a fondo:** prueba cada área de AF y la detección de sujeto (bloque 5). ★\n4. **Sesión 4 — Ráfaga y RAW burst** con pre-disparo (bloque 6).\n5. **Sesión 5 — Personalización:** monta Mi menú, back-button focus y los tres modos C (bloques 11-12).\n6. **Sesión 6 — Vídeo** si vas a grabar (bloque 10).\n\nDominar los bloques 5, 6, 11 y 12 es lo que convierte la R7 de \"una cámara que dispara\" en \"una cámara que responde como tú quieres\"."
+        }
+      ]
+    },
+    "gearGuides": [
+      {
+        "title": "Flash Neewer Z2PRO-C",
+        "items": [
+          "TTL — mide solo. Corrige con la compensación de flash.",
+          "HSS — obligatorio por encima de 1/250 s, la velocidad de sincronización de la R7.",
+          "Rebote — cabeza redonda al techo o pared para luz suave.",
+          "Fuera de cámara por 2,4G — luz lateral tipo estudio.",
+          "Cortina trasera — en escenas con arrastre de luz."
+        ],
+        "symbol": "bolt.fill"
+      },
+      {
+        "title": "Filtros",
+        "items": [
+          "CPL polarizador — cielos, reflejos y saturación. Resta ~1,5 pasos. Gíralo; máximo efecto a 90° del sol. Evítalo en gran angular con mucho cielo.",
+          "Black Mist ¼ — halo cinematográfico, suaviza piel y altas luces. Pérdida de luz mínima.",
+          "ND100000 — solo sol y eclipses, ~16,5 pasos. No sirve como ND de paisaje; para agua sedosa a pleno día haría falta un ND de 6 a 10 pasos."
+        ],
+        "symbol": "circle.circle"
+      },
+      {
+        "title": "Roscas de filtro → 77 mm",
+        "items": [
+          "70-200 f/2.8L → 77 mm directo, sin anillo",
+          "Sigma 10-18 → anillo 67 → 77",
+          "Sigma 18-50 → anillo 55 → 77",
+          "RF 50 f/1.8 → anillo 43 → 77",
+          "RF 16 f/2.8 → anillo 43 → 77"
+        ],
+        "symbol": "link"
+      },
+      {
+        "title": "Trípode de carbono (162 cm)",
+        "items": [
+          "Rótula de bola: afloja, encuadra, aprieta. Para horizontes rectos usa el nivel de la cámara.",
+          "Desactiva la estabilización (IBIS y la del objetivo) cuando esté montado: en trípode puede introducir microvibración.",
+          "Con el 70-200 montado, cuelga peso del gancho central y no extiendas la última sección de las patas si puedes evitarlo.",
+          "Dispara con temporizador de 2 s para no transmitir el pulso al pulsar."
+        ],
+        "symbol": "epm.tripod"
+      },
+      {
+        "title": "Gimbal FeiyuTech SCORP C2",
+        "items": [
+          "Carga máxima 3,5 kg. Tu combinación más pesada (R7 + 70-200 f/2.8L + adaptador ≈ 2,2 kg) entra con margen.",
+          "Desactiva el IS digital de vídeo cuando grabes con gimbal: los dos sistemas se pelean y aparecen artefactos.",
+          "Equilibra siempre antes de encender: primero el eje de inclinación, luego el de balanceo y por último el de giro.",
+          "Con teleobjetivo, usa el soporte de objetivo que trae para repartir el peso."
+        ],
+        "symbol": "video"
+      },
+      {
+        "title": "Tarjetas y ranuras",
+        "items": [
+          "Dos Lexar Silver PRO 128 GB, UHS-II V60 (280 lectura / 120 escritura). Una en cada ranura: es lo que la R7 aprovecha.",
+          "Modos: copia idéntica en ambas como respaldo, RAW en una y JPEG en otra, o foto y vídeo separados.",
+          "Ojo: si emparejas una UHS-II con una UHS-I en modo respaldo, manda la más lenta. Para ráfaga larga usa las dos Silver PRO."
+        ],
+        "symbol": "sdcard"
+      },
+      {
+        "title": "Baterías",
+        "items": [
+          "La R7 usa LP-E6NH. Las LP-E6P encajan y funcionan.",
+          "Al ser de otra marca, Canon puede mostrar aviso de batería no reconocida y el porcentaje puede no ser exacto. Llévalas como repuesto, pero deja la original para lo importante.",
+          "El visor y el IBIS consumen bastante: en jornada larga cuenta con dos o tres."
+        ],
+        "symbol": "battery.100"
+      },
+      {
+        "title": "Disparador Godox X3PRO-C",
+        "items": [
+          "Da control TTL, HSS y grupos desde la cámara, y sirve de disparador remoto.",
+          "Compatible con tu Neewer Z2PRO-C: el flash tiene doble sistema 2,4 GHz y admite el sistema Godox X, incluidos los transmisores X3.",
+          "Para emparejarlos:",
+          "Actualiza el firmware del flash por USB-C (centro de descargas de Neewer). Sin él no hay compatibilidad.",
+          "En el flash, cambia el sistema inalámbrico de Neewer Q a Godox X.",
+          "Mismo canal y grupo en flash y disparador.",
+          "No puedes usar los dos sistemas a la vez: o Neewer Q o Godox X."
+        ],
+        "symbol": "dot.radiowaves.left.and.right"
+      },
+      {
+        "title": "Kit de limpieza",
+        "items": [
+          "Empieza siempre por el soplador. Nunca uses aire comprimido en lata: el propelente puede salpicar el sensor.",
+          "Pincel y lápiz son solo para lentes, nunca para el sensor.",
+          "Los hisopos húmedos son limpieza en húmedo, último recurso. El sensor de la R7 va montado sobre el IBIS y flota, así que requiere mano muy suave y un solo pase por cara.",
+          "Antes de nada, prueba la limpieza automática del menú."
+        ],
+        "symbol": "sparkles"
+      },
+      {
+        "title": "Intervalómetro Modelan",
+        "items": [
+          "Disparador remoto por cable con temporizador de intervalos: hace bulb largo, intervalos y número de tomas sin tocar la cámara.",
+          "Para Vía Láctea, estelas de estrellas y time-lapse: fija el intervalo y olvídate. Evita la trepidación de pulsar el disparador.",
+          "Con él no necesitas el receptor Godox para el intervalómetro."
+        ],
+        "symbol": "timer"
+      },
+      {
+        "title": "Kit de filtros ND suave (ND2/4/8)",
+        "items": [
+          "El ND8 (3 pasos) es el que te faltaba para agua sedosa a media luz (amanecer, atardecer, bosque en sombra), lo que el ND100000 no puede hacer.",
+          "Apila ND8 + CPL para ganar aún más tiempo de exposición y quitar brillos del agua a la vez.",
+          "Sigue sin ser un ND de 10 pasos: a pleno sol de mediodía no llega para segundos de exposición.",
+          "El UV y el FLD del kit puedes dejarlos guardados: el UV no aporta en digital y el FLD lo corriges mejor con balance de blancos."
+        ],
+        "symbol": "circle.lefthalf.filled"
+      },
+      {
+        "title": "Seguidor estelar Nomad",
+        "items": [
+          "Montura que gira con el cielo: compensa la rotación de la Tierra para hacer exposiciones de minutos con las estrellas puntuales, no movidas. Es un salto enorme en detalle y ruido frente a la toma corta.",
+          "Alineación: apunta el eje al norte (Polar) con el láser incluido antes de empezar. Sin alineación no sirve.",
+          "Ajustes: baja el ISO (400–1600) y sube el tiempo (1–4 min). Ganas cielo limpísimo.",
+          "El primer plano saldrá movido porque la montura gira: dispara una segunda toma del paisaje con el seguidor parado y combínalas en edición.",
+          "Carga ligera: va bien con el 10-18 y el RF 50. Con el 70-200 se complica el equilibrio."
+        ],
+        "symbol": "moon.stars"
+      }
+    ],
+    "extraGuides": [
+      {
+        "title": "Astrofotografía con el Nomad y la R7",
+        "intro": "Guía de campo para el seguidor estelar Move Shoot Move Nomad con tu Canon EOS R7. Datos del fabricante: carga máxima 3,5 kg, velocidad sideral (15°/h), batería hasta 6 h por USB-C, hemisferio N/S por interruptor, focal recomendada hasta 200 mm. Los tiempos de exposición son puntos de partida: comprueba siempre las estrellas al 100 % en la pantalla.",
+        "sections": [
+          {
+            "title": "1. Qué llevar",
+            "body": "- Nomad cargado (USB-C; 6 h a tope, menos con frío).\n- Trípode de carbono bien abierto, sin extender la última sección; gancho con peso.\n- **Dos rótulas**: una debajo del Nomad para alinear (la del trípode) y otra encima para encuadrar la cámara. Si solo tienes una, alinea con las patas y usa la rótula arriba, o compra la cuña/rótula pequeña de MSM.\n- Intervalómetro Modelan (Bulb exacto, series, sin tocar la cámara).\n- Baterías de repuesto (el IBIS y el visor gastan; el frío también).\n- Frontal de luz roja, paño para el rocío, calentador de lente si hay humedad.\n- Objetivo principal: Sigma 10-18 f/2.8 (Vía Láctea, paisaje nocturno). Secundario: RF 50 f/1.8 (constelaciones, Andrómeda grande). El 70-200 solo con mucha práctica."
+          },
+          {
+            "title": "2. Peso de tus combinaciones (límite 3,5 kg)",
+            "body": "- R7 (≈610 g con batería) + Sigma 10-18 (≈260 g) + rótula (≈350 g): **≈1,2 kg**. Perfecto.\n- R7 + RF 50 f/1.8 (≈160 g) + rótula: **≈1,1 kg**. Perfecto.\n- R7 + EF 70-200 f/2.8L IS II (≈1,5 kg) + adaptador (≈110 g) + rótula: **≈2,6 kg**. Dentro del límite, pero con brazo de palanca largo: equilibra sobre el eje y usa la zapata del objetivo, no la de la cámara.\n- Con extensor 1,4× el peso sube poco, pero la focal (280 mm reales, 448 mm eq.) ya está fuera de lo recomendado: no para el Nomad."
+          },
+          {
+            "title": "3. Montaje, de abajo arriba",
+            "body": "1. Trípode nivelado (nivel electrónico de la R7 o burbuja).\n2. Rótula del trípode → Nomad encima, con la placa Arca o el tornillo de 1/4\".\n3. Interruptor del Nomad en **N** (hemisferio norte).\n4. Rótula pequeña sobre el Nomad → cámara.\n5. Cámara: **IBIS desactivado**, IS del objetivo desactivado, enfoque manual, RAW, pantalla al mínimo de brillo, temporizador o intervalómetro.\n6. Quita la correa de la cámara o átala: con viento hace vibrar todo."
+          },
+          {
+            "title": "4. Alinear al norte celeste",
+            "body": "- El Nomad debe girar alrededor de un eje paralelo al eje de la Tierra: su eje tiene que apuntar al **polo norte celeste**, que está a 0,65° de la estrella Polar. Para focales cortas, apuntar a la Polar basta.\n- La Polar está en el **norte**, a una **altura igual a tu latitud**: en León, unos **42,6°** sobre el horizonte.\n- Encuéntrala con las «guardas» del Carro (Osa Mayor): prolonga 5 veces la distancia Merak→Dubhe. O con la W de Casiopea, al otro lado.\n- Usa la herramienta **Localizar la Polar** de esta app (Referencia → Herramientas) para girar e inclinar hasta tenerla; después afina con el láser del Nomad.\n- **Láser**: enciéndelo solo lo justo, nunca hacia aviones, personas ni casas (en España los punteros potentes están restringidos y apuntar a una aeronave es delito). Mira el haz desde detrás del Nomad y lleva el punto exactamente sobre la Polar.\n- Aprieta la rótula de abajo y **no la toques más**. Enciende el Nomad: ya está siguiendo. Encuadra solo con la rótula de arriba."
+          },
+          {
+            "title": "5. Ajustes por objetivo (puntos de partida)",
+            "body": "- **Sigma 10-18 a 10-14 mm, f/2.8**: ISO 800–1600, **2–4 min**. Con buena alineación aguanta sin problema.\n- **RF 50 f/1.8 a f/2.2–2.8**: ISO 800–1600, **60–120 s**. Andrómeda, Pléyades, Orión.\n- **EF 70-200 a 70–100 mm, f/2.8–3.2**: ISO 1600–3200, **30–60 s**. A 200 mm (320 mm eq.) solo con alineación perfecta y tomas de 20–30 s apiladas.\n- Modo **M**, o **B** con el intervalómetro para más de 30 s. Balance de blancos 3800–4200 K (en RAW da igual, pero ayuda a juzgar en pantalla).\n- Reducción de ruido de larga exposición: **desactivada** si haces series (duplica el tiempo); activada si es una toma única.\n- Haz **varias tomas iguales** (10–30) y apílalas luego (Sequator en Windows, Siril gratis en Mac): el ruido baja mucho más que con una sola toma larga."
+          },
+          {
+            "title": "6. Enfocar a infinito de noche",
+            "body": "- Enfoque manual. Apunta a la estrella más brillante, Live View, ampliación ×10, y gira el anillo hasta que el punto sea lo más pequeño posible. En la R7 activa el **realce de enfoque (peaking)** y la **asistencia MF**.\n- Fija el anillo con un trozo de cinta: se mueve solo al tocar la cámara.\n- Revisa el enfoque cada 30–45 min: el frío contrae el objetivo y se desplaza."
+          },
+          {
+            "title": "7. El paisaje sale movido",
+            "body": "- Mientras el Nomad sigue las estrellas, el suelo se arrastra. Haz **una toma aparte con el Nomad apagado** para el primer plano (misma focal y encuadre, 30–60 s, ISO alto o linterna suave) y fúndelas luego en el ordenador.\n- O compón de forma que el suelo sea una silueta: el arrastre no se nota."
+          },
+          {
+            "title": "8. Errores típicos",
+            "body": "- Estrellas alargadas en todas: mala alineación (vuelve a la Polar) o focal demasiado larga para el tiempo.\n- Estrellas alargadas solo en una zona: el objetivo no está perpendicular / coma del objetivo; cierra medio paso.\n- Trepidación en todas las tomas: IBIS activado, correa al viento o trípode flojo.\n- Imagen oscura con el cielo naranja: contaminación lumínica; baja ISO y sube tiempo, o busca cielo más oscuro (Picos de Europa, Montaña de Riaño, Las Médulas).\n- Vaho en la lente a mitad de sesión: calentador o paño cada pocos minutos."
+          }
+        ]
+      }
+    ],
+    "ndReference": [
+      {
+        "name": "CPL",
+        "stops": 1.5
+      },
+      {
+        "name": "ND2",
+        "stops": 1
+      },
+      {
+        "name": "ND4",
+        "stops": 2
+      },
+      {
+        "name": "ND8",
+        "stops": 3
+      },
+      {
+        "name": "ND64",
+        "stops": 6
+      },
+      {
+        "name": "ND1000",
+        "stops": 10
+      },
+      {
+        "name": "ND100000 (solar)",
+        "stops": 16.6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Canon EOS R7 — Guía de usuario (flash y obturador)",
+      "url": "https://cam.start.canon/es/C005/manual/html/UG-04_Shooting-1_0150.html",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "title": "Canon EOS R7 — Especificaciones",
+      "url": "https://downloads.canon.com/notthistime/cameras/better/EOSR7_specifications-5-22.pdf",
+      "checkedOn": "2026-12-21"
+    }
+  ]
+}

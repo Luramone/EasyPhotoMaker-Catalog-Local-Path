@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "rf-50",
+  "packVersion": 1,
+  "accessory": {
+    "id": "rf-50",
+    "kind": "lens",
+    "name": "Canon RF 50mm f/1.8 STM",
+    "details": "Fijo luminoso: retrato y poca luz",
+    "focalMin": 50,
+    "focalMax": 50,
+    "maxAperture": 1.8,
+    "filterThread": 43,
+    "mountId": "canon-rf",
+    "guide": {
+      "summary": "El «nifty fifty» RF: 50 mm f/1.8 ligero (160 g) que en la R7 equivale a 80 mm, un retratista de bolsillo con muy poca luz necesaria.",
+      "setup": [
+        "RF nativo: directo en la R7. Interruptor FOCUS/CONTROL en el anillo, como el RF 16.",
+        "Rosca 43 mm. Parasol ES-65B opcional (no incluido)."
+      ],
+      "inUse": [
+        "f/1.8 para separar del fondo en interior; f/2.8 ya es muy nítido; f/4–5.6 óptimo.",
+        "Enfoque mínimo 30 cm: detalles y comida con fondo fundido.",
+        "El AF STM es algo lento y audible: para vídeo usa el Sigma 18-50."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "retrato-interior",
+            "retrato-exterior",
+            "navidad"
+          ],
+          "tip": "f/2–2.8, detección de ojos, a 1,5–2,5 m del sujeto, luces de fondo lejos para bokeh de bolas."
+        },
+        {
+          "sceneIds": [
+            "noche-mano",
+            "concierto"
+          ],
+          "tip": "f/1.8, 1/125, ISO auto hasta 6400: el objetivo que más luz recoge de tu mochila."
+        }
+      ],
+      "cautions": [
+        "A f/1.8 la profundidad de campo es milimétrica: enfoca al ojo más cercano."
+      ],
+      "specs": [
+        "RF · 50 mm f/1.8–22 · enfoque mín. 30 cm · 0,25× · filtro 43 mm · 160 g · STM"
+      ],
+      "sources": [
+        {
+          "title": "Canon RF 50mm F1.8 STM (web Canon)",
+          "url": "https://www.canon-europe.com/lenses/rf-50mm-f1-8-stm-lens/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Canon RF 50mm F1.8 STM (web Canon)",
+      "url": "https://www.canon-europe.com/lenses/rf-50mm-f1-8-stm-lens/"
+    }
+  ]
+}

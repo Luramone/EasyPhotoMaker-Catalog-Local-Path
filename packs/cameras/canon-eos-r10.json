@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 2,
+  "packId": "canon-eos-r10",
+  "packVersion": 1,
+  "camera": {
+    "id": "canon-eos-r10",
+    "brand": "Canon",
+    "model": "EOS R10",
+    "controlModel": "interchangeableLens",
+    "mount": {
+      "id": "canon-rf",
+      "acceptsNative": [
+        "canon-rf",
+        "canon-rf-s"
+      ],
+      "displayName": "RF (RF y RF-S directos; EF/EF-S con adaptador EF-EOS R)"
+    },
+    "sensor": {
+      "format": "aps-c",
+      "type": "APS-C CMOS",
+      "megapixels": 24.2,
+      "cropFactor": 1.6,
+      "pixelPitchMicrons": 3.72
+    },
+    "iso": {
+      "base": 100,
+      "normalMin": 100,
+      "normalMax": 32000,
+      "expandedMax": 51200,
+      "preferredMax": 6400
+    },
+    "exposureModes": [
+      {
+        "semanticId": "sceneIntelligentAuto",
+        "deviceLabel": "A+",
+        "name": "Escena inteligente automática",
+        "use": "La cámara decide todo. Para empezar, poco control."
+      },
+      {
+        "semanticId": "flexiblePriority",
+        "deviceLabel": "Fv",
+        "name": "Prioridad flexible",
+        "use": "Fijas lo que quieras (velocidad, diafragma, ISO) y dejas el resto en AUTO. P, Tv, Av y M en uno."
+      },
+      {
+        "semanticId": "program",
+        "deviceLabel": "P",
+        "name": "Programa",
+        "use": "La cámara fija velocidad y diafragma; tú el resto."
+      },
+      {
+        "semanticId": "shutterPriority",
+        "deviceLabel": "Tv",
+        "name": "Prioridad a la velocidad",
+        "use": "Fijas la velocidad. Para congelar o mostrar movimiento."
+      },
+      {
+        "semanticId": "aperturePriority",
+        "deviceLabel": "Av",
+        "name": "Prioridad al diafragma",
+        "use": "Fijas la apertura. El más usado en foto general: controlas la profundidad de campo."
+      },
+      {
+        "semanticId": "manual",
+        "deviceLabel": "M",
+        "name": "Manual",
+        "use": "Control total. Con ISO Auto sigue siendo cómodo. Para Bulb, selecciona BULB como velocidad en M."
+      },
+      {
+        "semanticId": "custom1",
+        "deviceLabel": "C1",
+        "name": "Personalizado 1",
+        "use": "Configuración completa memorizada, recuperable al instante."
+      },
+      {
+        "semanticId": "custom2",
+        "deviceLabel": "C2",
+        "name": "Personalizado 2",
+        "use": "Configuración completa memorizada, recuperable al instante."
+      }
+    ],
+    "shutterModes": [
+      {
+        "id": "mechanical",
+        "name": "Mecánico",
+        "flashSupported": true,
+        "flashSyncSeconds": 0.005,
+        "fastestSeconds": 0.00025,
+        "maxBurstFps": 15
+      },
+      {
+        "id": "electronicFirstCurtain",
+        "name": "Primera cortinilla electrónica",
+        "flashSupported": true,
+        "flashSyncSeconds": 0.004,
+        "fastestSeconds": 0.00025,
+        "maxBurstFps": 15
+      },
+      {
+        "id": "electronic",
+        "name": "Electrónico",
+        "flashSupported": false,
+        "fastestSeconds": 6.25e-05,
+        "maxBurstFps": 23
+      }
+    ],
+    "af": {
+      "operations": [
+        "single",
+        "continuous",
+        "manual"
+      ],
+      "subjectDetection": [
+        "people",
+        "animals",
+        "vehicles"
+      ],
+      "labels": {
+        "single": "One-Shot",
+        "continuous": "Servo",
+        "manual": "MF"
+      }
+    },
+    "meteringModes": [
+      "evaluative",
+      "partial",
+      "spot",
+      "centerWeighted"
+    ],
+    "stabilization": {
+      "body": false,
+      "note": "Sin IBIS: la estabilización depende del objetivo (IS). A mano, respeta la regla 1/(focal eq.) sin margen extra."
+    },
+    "video": {
+      "summary": "4K 30p sobremuestreado · 4K 60p con recorte · FHD 120p"
+    },
+    "storage": "Una ranura SD UHS-II",
+    "battery": "LP-E17",
+    "notes": [
+      "Flash integrado (NG 6): útil como relleno suave de emergencia o como maestro óptico.",
+      "Sincro de flash más baja que en cuerpos superiores: 1/200 s mecánico, 1/250 s con primera cortinilla electrónica.",
+      "Sin estabilización en el cuerpo: con objetivos sin IS, sube la velocidad o usa apoyo."
+    ],
+    "warnings": [
+      "Los presets son puntos de partida: revisa siempre el histograma y ajusta a la luz real."
+    ],
+    "ndReference": [
+      {
+        "name": "CPL",
+        "stops": 1.5
+      },
+      {
+        "name": "ND2",
+        "stops": 1
+      },
+      {
+        "name": "ND4",
+        "stops": 2
+      },
+      {
+        "name": "ND8",
+        "stops": 3
+      },
+      {
+        "name": "ND64",
+        "stops": 6
+      },
+      {
+        "name": "ND1000",
+        "stops": 10
+      },
+      {
+        "name": "ND100000 (solar)",
+        "stops": 16.6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Canon Europe — EOS R10 Specifications",
+      "url": "https://canon-europe.com/cameras/eos-r10/specifications",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "title": "Canon Asia — EOS R10 Specification",
+      "url": "https://id.canon/en/consumer/eos-r10-body/specification",
+      "checkedOn": "2026-12-21"
+    }
+  ]
+}

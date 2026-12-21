@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "sigma-10-18",
+  "packVersion": 1,
+  "accessory": {
+    "id": "sigma-10-18",
+    "kind": "lens",
+    "name": "Sigma 10-18mm f/2.8 DC DN",
+    "details": "Ultra angular f/2.8: paisaje, arquitectura, interiores, astro",
+    "focalMin": 10,
+    "focalMax": 18,
+    "maxAperture": 2.8,
+    "filterThread": 67,
+    "mountId": "canon-rf-s",
+    "guide": {
+      "summary": "Ultra gran angular f/2.8 para APS-C (eq. 16–29 mm), muy ligero (260 g) y con rosca de 67 mm. Es tu objetivo de Vía Láctea, auroras, interiores estrechos y arquitectura; también vlog a 10 mm.",
+      "setup": [
+        "Montura RF-S nativa: directo en la R7. No funciona en la 2000D.",
+        "Parasol de pétalos. Rosca 67 mm: tu CPL de 67 y, con anillo 67→77, el resto de filtros.",
+        "Para astro: MF, enfoca en vivo con lupa 10× sobre una estrella hasta que sea un punto y no toques más el anillo."
+      ],
+      "inUse": [
+        "Las líneas verticales se inclinan si no nivelas: usa el nivel electrónico de la R7 en arquitectura.",
+        "A 10 mm todo lo cercano se agranda: acércate al primer plano para dar profundidad en paisaje.",
+        "El CPL en 10–14 mm oscurece el cielo de forma desigual: úsalo con moderación o a 18 mm.",
+        "Para astro f/2.8 es utilizable; f/3.2 limpia las esquinas."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "via-lactea",
+            "seguidor",
+            "auroras"
+          ],
+          "tip": "10–12 mm, f/2.8, ISO 3200, 15–20 s sin tracker (regla NPF de Referencia) o 90–120 s con el Nomad."
+        },
+        {
+          "sceneIds": [
+            "arquitectura",
+            "interiores"
+          ],
+          "tip": "12–14 mm, f/5.6–8, nivel activado; céntrate y endereza en edición si hace falta."
+        },
+        {
+          "sceneIds": [
+            "paisaje-dia",
+            "hora-dorada"
+          ],
+          "tip": "f/8, hiperfocal a 10 mm ≈ 0,6 m: enfoca a 1 m y todo sale nítido."
+        }
+      ],
+      "cautions": [
+        "Sin estabilizador óptico; en vídeo a 10 mm casi no se nota.",
+        "Vignetting a f/2.8 en las esquinas: corrígelo en revelado o cierra a f/4 de día."
+      ],
+      "specs": [
+        "RF-S · 10–18 mm f/2.8–22 · enfoque mín. 11,6 cm · filtro 67 mm · 260 g"
+      ],
+      "sources": [
+        {
+          "title": "Sigma 10-18mm F2.8 DC DN | Contemporary (web oficial Sigma)",
+          "url": "https://www.sigma-global.com/en/lenses/c023_10_18_28/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Sigma 10-18mm F2.8 DC DN | Contemporary (web oficial Sigma)",
+      "url": "https://www.sigma-global.com/en/lenses/c023_10_18_28/"
+    }
+  ]
+}

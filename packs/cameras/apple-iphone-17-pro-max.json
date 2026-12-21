@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "packId": "apple-iphone-17-pro-max",
+  "packVersion": 1,
+  "camera": {
+    "id": "apple-iphone-17-pro-max",
+    "brand": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "controlModel": "phone",
+    "mount": {
+      "id": "apple-iphone-17-pro-max-builtin",
+      "acceptsNative": [],
+      "displayName": "Ópticas integradas (0,5× · 1× · 2× · 4× · 8×); sin objetivos intercambiables"
+    },
+    "sensor": {
+      "format": "phone",
+      "type": "Varios sensores (según lente)",
+      "megapixels": 48,
+      "cropFactor": 1.0
+    },
+    "iso": {
+      "preferredMax": 1600
+    },
+    "exposureModes": [],
+    "shutterModes": [],
+    "opticalModules": [
+      {
+        "id": "ultrawide",
+        "label": "0,5×",
+        "equivalentFocalMm": 13,
+        "aperture": 2.2,
+        "megapixels": 48,
+        "kind": "optical",
+        "note": "120°; también macro a 48 Mpx"
+      },
+      {
+        "id": "main",
+        "label": "1×",
+        "equivalentFocalMm": 24,
+        "aperture": 1.78,
+        "megapixels": 48,
+        "kind": "optical",
+        "note": "Principal, estabilizada; la de mejor calidad"
+      },
+      {
+        "id": "main-2x",
+        "label": "2×",
+        "equivalentFocalMm": 48,
+        "aperture": 1.78,
+        "megapixels": 12,
+        "kind": "sensorCrop",
+        "note": "Recorte del sensor principal con calidad óptica"
+      },
+      {
+        "id": "tele",
+        "label": "4×",
+        "equivalentFocalMm": 100,
+        "aperture": 2.8,
+        "megapixels": 48,
+        "kind": "optical",
+        "note": "Teleobjetivo estabilizado en 3D"
+      },
+      {
+        "id": "tele-8x",
+        "label": "8×",
+        "equivalentFocalMm": 200,
+        "aperture": 2.8,
+        "megapixels": 12,
+        "kind": "sensorCrop",
+        "note": "Recorte del tele con calidad óptica; a partir de aquí el zoom es digital (hasta 40×)"
+      }
+    ],
+    "captureModes": [
+      {
+        "id": "photo",
+        "name": "Foto",
+        "use": "El modo general. Toca para enfocar; desliza el sol para la exposición; mantén pulsado para bloquear AE/AF."
+      },
+      {
+        "id": "portrait",
+        "name": "Retrato",
+        "use": "Fondo desenfocado por software con control de profundidad (ƒ simulada) e Iluminación de Retratos. Sujeto a 0,5–2,5 m."
+      },
+      {
+        "id": "night",
+        "name": "Noche (automático)",
+        "use": "Se activa solo con poca luz: aparece el icono de la luna. Toca para ajustar los segundos; con trípode permite tiempos largos."
+      },
+      {
+        "id": "macro",
+        "name": "Macro",
+        "use": "Se activa al acercarte a menos de ~10 cm con el 0,5×. Aparece el icono de la flor."
+      },
+      {
+        "id": "burst",
+        "name": "Ráfaga",
+        "use": "Desliza el disparador a la izquierda (o botón de volumen configurado) y mantén."
+      },
+      {
+        "id": "longExposure",
+        "name": "Exposición larga (Live Photo)",
+        "use": "Dispara con Live Photo activado y, en Fotos, elige el efecto «Exposición larga»: agua sedosa y estelas sin filtros."
+      },
+      {
+        "id": "proraw",
+        "name": "ProRAW",
+        "use": "Activa RAW en la esquina para editar después con más margen (archivos grandes)."
+      }
+    ],
+    "af": {
+      "operations": [
+        "auto",
+        "manual"
+      ],
+      "subjectDetection": [
+        "people",
+        "animals"
+      ],
+      "labels": {
+        "single": "Toque para enfocar",
+        "continuous": "Seguimiento automático",
+        "manual": "Mantén pulsado (bloqueo AE/AF)"
+      }
+    },
+    "meteringModes": [
+      "evaluative"
+    ],
+    "stabilization": {
+      "body": true,
+      "note": "Estabilización óptica en principal, 2×, 4× y 8×; Modo Acción en vídeo."
+    },
+    "video": {
+      "summary": "4K hasta 120 fps (Dolby Vision) · ProRes · Modo Cine · Modo Acción"
+    },
+    "storage": "Memoria interna",
+    "battery": "Integrada",
+    "notes": [
+      "No hay diafragma, velocidad ni ISO que ajustar en la app Cámara: controlas la LENTE, el MODO y la compensación de exposición (el sol junto al recuadro de enfoque).",
+      "Entre 1× y 2× y entre 4× y 8× el zoom es un recorte del sensor con calidad óptica; más allá de 8× es digital: mejor acércate.",
+      "Limpia la lente antes de disparar: es la causa nº 1 de fotos blandas con el móvil.",
+      "Para control manual real (velocidad, ISO, enfoque) necesitas una app de terceros (Halide, ProCamera…); esta ficha asume la app Cámara de Apple."
+    ],
+    "warnings": [
+      "No apuntes al sol directamente ni con zoom: puede dañar el sensor. Para eclipses, filtro solar certificado delante de las lentes."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Apple — Especificaciones técnicas del iPhone 17 Pro Max",
+      "url": "https://support.apple.com/es-es/125091",
+      "checkedOn": "2026-12-21"
+    }
+  ]
+}

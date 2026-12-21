@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "neewer-z2pro",
+  "packVersion": 1,
+  "accessory": {
+    "id": "neewer-z2pro",
+    "kind": "flash",
+    "name": "Neewer Z2PRO-C",
+    "details": "TTL, HSS, rebote, radio 2,4G fuera de cámara",
+    "hasTTL": true,
+    "hasHSS": true,
+    "features": [
+      "flash"
+    ],
+    "guide": {
+      "summary": "Flash de zapata de cabezal redondo (76 Ws) con TTL, HSS hasta 1/8000 s, batería de litio y radio 2,4 GHz. Compatible con el sistema Godox X, así que lo puedes disparar fuera de cámara con el X3PRO-C.",
+      "setup": [
+        "Carga la batería del todo antes del primer uso (USB-C, unas 2,5 h con cargador 5 V/2 A).",
+        "En la zapata de la R7: encaja, gira el anillo de bloqueo y enciende el flash antes que la cámara. Modo TTL para empezar.",
+        "Fuera de cámara con el Godox X3PRO-C: en el flash, menú inalámbrico → esclavo (RX) → RX COMPAT = Godox X; mismo canal/ID y el grupo que elijas en el X3PRO. Los sistemas Q (Neewer) y X (Godox) no pueden usarse a la vez.",
+        "Actualiza el firmware desde la web de Neewer si el emparejado falla: la compatibilidad Godox X requiere el último firmware."
+      ],
+      "inUse": [
+        "Zoom automático 28–105 mm: sigue a la focal. En manual, zoom corto (28) para abrir el haz y rebotar; largo (105) para concentrar luz a distancia.",
+        "Rebota (cabezal 330° horizontal, −7° a 120° vertical) en techo o pared blanca: luz suave y sin sombras duras. Con techos altos u oscuros, usa el difusor o dispara directo con potencia baja.",
+        "TCM: con una foto TTL que te guste, pulsa TCM y pasa a manual con esa misma potencia para que no cambie entre disparos.",
+        "FEC (compensación): −0,7 a −1 EV para un relleno discreto de día; 0 para luz principal en interior.",
+        "Luces de modelado LED (2×2 W, 3300 K): úsalas para enfocar en oscuridad o previsualizar sombras; también sirven de luz continua para vídeo corto.",
+        "Tras unos 100 destellos seguidos a plena potencia el flash se protege del calor: baja potencia o espera."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "retrato-interior",
+            "evento-interior",
+            "boda",
+            "navidad"
+          ],
+          "tip": "Rebotado al techo, TTL +0,3 EV, zoom manual 35 mm; si quieres brillo en los ojos usa la tarjeta reflectora o un difusor."
+        },
+        {
+          "sceneIds": [
+            "retrato-exterior",
+            "retrato-contraluz"
+          ],
+          "tip": "Relleno a pleno sol: HSS activado desde el disparador o el flash, potencia alta (1/2–1/1) a 1–1,5 m; recicla en 1,5 s."
+        },
+        {
+          "categories": [
+            "accion"
+          ],
+          "tip": "Potencias bajas (1/32–1/128) dan destellos ultracortos (hasta 1/20000 s) que congelan gotas y saltos mejor que la velocidad de obturación."
+        },
+        {
+          "categories": [
+            "noche"
+          ],
+          "tip": "Para iluminar un primer plano en una toma nocturna, un destello manual a 1/16–1/64 durante la exposición larga (segunda cortinilla) basta."
+        }
+      ],
+      "cautions": [
+        "La R50 necesita adaptador AD-E1; la R7 es compatible directamente.",
+        "No tapes la ventana del flash con los dedos ni lo dispares pegado a la piel: 76 Ws calienta.",
+        "Si vas a guardarlo semanas, deja la batería a media carga."
+      ],
+      "specs": [
+        "76 Ws · zoom 28–105 mm auto/manual · 1/1–1/256 · HSS 1/8000 s · TTL E-TTL II · S1/S2 óptico",
+        "Batería 7,2 V / 3000 mAh ≈ 600 destellos a plena potencia · reciclaje 1,5 s · destello 1/350–1/20000 s",
+        "Radio 2,4 GHz: 32 canales, 99 ID, 100 m; maestro grupos M/A/B/C; esclavo A–E; compatible Godox X (RX COMPAT)",
+        "580 g · montura Bowens con adaptador"
+      ],
+      "sources": [
+        {
+          "title": "Neewer Z2PRO-C (página oficial)",
+          "url": "https://neewer.com/products/neewer-z2pro-c-76ws-ttl-round-head-flash-speedlite-for-canon-66606692"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Neewer Z2PRO-C (página oficial)",
+      "url": "https://neewer.com/products/neewer-z2pro-c-76ws-ttl-round-head-flash-speedlite-for-canon-66606692"
+    }
+  ]
+}

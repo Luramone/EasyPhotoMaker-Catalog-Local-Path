@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "efs-10-22",
+  "packVersion": 1,
+  "accessory": {
+    "id": "efs-10-22",
+    "kind": "lens",
+    "name": "Canon EF-S 10-22mm f/3.5-4.5 USM",
+    "details": "Gran angular real, USM. Arquitectura, interiores, paisaje",
+    "focalMin": 10,
+    "focalMax": 22,
+    "maxAperture": 3.5,
+    "mountId": "canon-ef-s",
+    "needsAdapter": true,
+    "filterThread": 77,
+    "guide": {
+      "summary": "Ultra gran angular EF-S 10-22 USM (eq. 16–35 mm) de la 2000D; en la R7 con adaptador. Menos luminoso que el Sigma 10-18 pero muy nítido cerrado a f/8.",
+      "setup": [
+        "En la R7: adaptador EF-EOS R (punto blanco para EF-S). En la 2000D: directo."
+      ],
+      "inUse": [
+        "Cierra 1–2 pasos desde la máxima apertura para nitidez."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "arquitectura",
+            "paisaje-dia"
+          ],
+          "tip": "f/8 y nivel electrónico; su rosca es 77 mm: tus filtros van directos."
+        }
+      ],
+      "cautions": [],
+      "specs": [],
+      "sources": [],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": []
+}

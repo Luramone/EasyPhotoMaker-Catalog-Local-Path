@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "filtro-blackmist",
+  "packVersion": 1,
+  "accessory": {
+    "id": "filtro-blackmist",
+    "kind": "filter",
+    "name": "K&F Nano-Xcel Black Mist 1/4 77 mm",
+    "details": "Difusión suave para retrato y vídeo",
+    "features": [
+      "mist"
+    ],
+    "guide": {
+      "summary": "Filtro de difusión Black Mist 1/4 de 77 mm: suaviza los brillos (halo alrededor de luces), rebaja el contraste y la textura de la piel y da un aire «de cine» a retratos y noche urbana.",
+      "setup": [
+        "Se enrosca como cualquier filtro (77 mm directo en el EF 70-200; con anillo en los demás).",
+        "Sin ajuste: su efecto es fijo (1/4 es suave)."
+      ],
+      "inUse": [
+        "Se nota sobre todo con luces puntuales en cuadro (farolas, velas, neones) y a contraluz.",
+        "En retrato de día su efecto es sutil: perfecto para piel sin retoque.",
+        "Nunca para paisaje a pleno sol ni astro: pierdes nitidez y contraste en estrellas.",
+        "No lo apiles con el CPL: suman dos cristales y restan definición."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "retrato-interior",
+            "retrato-contraluz",
+            "navidad"
+          ],
+          "tip": "A f/1.8–2.8 con luces de fondo: halo suave y piel favorecida."
+        },
+        {
+          "sceneIds": [
+            "ciudad-noche",
+            "neones"
+          ],
+          "tip": "Las luces de la ciudad florecen: baja −0,3 EV para que no se quemen."
+        },
+        {
+          "sceneIds": [
+            "via-lactea",
+            "luna",
+            "estelas"
+          ],
+          "tip": "Quítalo: emborrona las estrellas."
+        }
+      ],
+      "cautions": [
+        "No corrige la exposición, pero reduce el contraste: sube un poco el contraste en revelado si hace falta."
+      ],
+      "specs": [
+        "77 mm · difusión 1/4 · revestimiento Nano-Xcel"
+      ],
+      "sources": [
+        {
+          "title": "K&F Concept — Black Mist 1/4 (web oficial)",
+          "url": "https://www.kentfaith.com/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "K&F Concept — Black Mist 1/4 (web oficial)",
+      "url": "https://www.kentfaith.com/"
+    }
+  ]
+}

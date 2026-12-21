@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "sigma-18-50",
+  "packVersion": 1,
+  "accessory": {
+    "id": "sigma-18-50",
+    "kind": "lens",
+    "name": "Sigma 18-50mm f/2.8 DC DN",
+    "details": "El de serie: f/2.8 constante, calle, diario, eventos",
+    "focalMin": 18,
+    "focalMax": 50,
+    "maxAperture": 2.8,
+    "filterThread": 55,
+    "mountId": "canon-rf-s",
+    "guide": {
+      "summary": "Zoom estándar luminoso para APS-C (eq. 29–80 mm) f/2.8 constante, compacto (290 g) y con enfoque mínimo de 12 cm en 18 mm. Es el objetivo «para todo»: calle, viajes, retrato ambiental, interiores y vídeo en gimbal. No tiene estabilizador óptico: usa el IBIS… que la R7 sí tiene.",
+      "setup": [
+        "Montura RF-S nativa: directo en la R7, sin adaptador. No funciona en la 2000D.",
+        "Parasol de pétalos incluido: llévalo siempre puesto.",
+        "Rosca de filtro 55 mm: usa los anillos step-up 55→67 o 55→77 para tus filtros."
+      ],
+      "inUse": [
+        "A f/2.8 es muy nítido en el centro; f/4–5.6 para paisajes con esquinas perfectas.",
+        "Semimacro a 18 mm: 12 cm de distancia mínima, ampliación 1:2,8 — flores, comida, detalles.",
+        "Para vídeo en gimbal es la focal ideal (18–24 mm) y su poco peso equilibra fácil.",
+        "Anillo de enfoque electrónico: en MF usa la lupa y el focus peaking de la R7."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "calle",
+            "viajes"
+          ],
+          "tip": "Quédate en 24–35 mm (eq. 38–56 mm), f/5.6, ISO auto, AF zona flexible: no pierdes ninguna escena."
+        },
+        {
+          "sceneIds": [
+            "comida",
+            "detalles",
+            "flores"
+          ],
+          "tip": "18 mm a 12–20 cm del plato, f/4; cuidado con tu propia sombra."
+        },
+        {
+          "sceneIds": [
+            "retrato-ambiental",
+            "retrato-interior"
+          ],
+          "tip": "50 mm (eq. 80) a f/2.8: retrato con contexto y fondo suave."
+        }
+      ],
+      "cautions": [
+        "Sin OS: en vídeo activa el IS digital de la R7 o usa el gimbal.",
+        "Diseñado para APS-C: no cubre fotograma completo."
+      ],
+      "specs": [
+        "RF-S · 18–50 mm f/2.8–22 · enfoque mín. 12,1 cm (18 mm) · 1:2,8 · filtro 55 mm · 290 g · sin estabilizador"
+      ],
+      "sources": [
+        {
+          "title": "Sigma 18-50mm F2.8 DC DN | Contemporary (web oficial Sigma)",
+          "url": "https://www.sigma-global.com/en/lenses/c021_18_50_28/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Sigma 18-50mm F2.8 DC DN | Contemporary (web oficial Sigma)",
+      "url": "https://www.sigma-global.com/en/lenses/c021_18_50_28/"
+    }
+  ]
+}

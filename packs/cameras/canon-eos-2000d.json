@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "packId": "canon-eos-2000d",
+  "packVersion": 1,
+  "camera": {
+    "id": "canon-eos-2000d",
+    "brand": "Canon",
+    "model": "EOS 2000D",
+    "controlModel": "interchangeableLens",
+    "mount": {
+      "id": "canon-ef",
+      "acceptsNative": [
+        "canon-ef",
+        "canon-ef-s"
+      ],
+      "displayName": "EF / EF-S (réflex; los RF no se pueden montar)"
+    },
+    "sensor": {
+      "format": "aps-c",
+      "type": "APS-C CMOS",
+      "megapixels": 24.1,
+      "cropFactor": 1.6,
+      "pixelPitchMicrons": 3.72
+    },
+    "iso": {
+      "base": 100,
+      "normalMin": 100,
+      "normalMax": 6400,
+      "expandedMax": 12800,
+      "preferredMax": 1600
+    },
+    "exposureModes": [
+      {
+        "semanticId": "sceneIntelligentAuto",
+        "deviceLabel": "A+",
+        "name": "Escena inteligente automática",
+        "use": "La cámara decide todo. Para empezar, poco control."
+      },
+      {
+        "semanticId": "program",
+        "deviceLabel": "P",
+        "name": "Programa",
+        "use": "La cámara fija velocidad y diafragma; tú el resto."
+      },
+      {
+        "semanticId": "shutterPriority",
+        "deviceLabel": "Tv",
+        "name": "Prioridad a la velocidad",
+        "use": "Fijas la velocidad. Para congelar o mostrar movimiento."
+      },
+      {
+        "semanticId": "aperturePriority",
+        "deviceLabel": "Av",
+        "name": "Prioridad al diafragma",
+        "use": "Fijas la apertura. El más usado en foto general: controlas la profundidad de campo."
+      },
+      {
+        "semanticId": "manual",
+        "deviceLabel": "M",
+        "name": "Manual",
+        "use": "Control total de velocidad y diafragma. Para Bulb, gira la velocidad más allá de 30\" hasta BULB en M."
+      }
+    ],
+    "shutterModes": [
+      {
+        "id": "mechanical",
+        "name": "Mecánico",
+        "flashSupported": true,
+        "flashSyncSeconds": 0.005,
+        "fastestSeconds": 0.00025,
+        "maxBurstFps": 3
+      }
+    ],
+    "af": {
+      "operations": [
+        "single",
+        "continuous",
+        "manual"
+      ],
+      "subjectDetection": [],
+      "labels": {
+        "single": "One-Shot",
+        "continuous": "AI Servo",
+        "manual": "MF"
+      }
+    },
+    "meteringModes": [
+      "evaluative",
+      "partial",
+      "centerWeighted"
+    ],
+    "stabilization": {
+      "body": false,
+      "note": "Sin IBIS: solo la estabilización del objetivo (IS) si la tiene."
+    },
+    "video": {
+      "summary": "Full HD 1080p a 30/25/24 fps · 720p a 60 fps · sin toma de micrófono"
+    },
+    "storage": "Una ranura SD (UHS-I)",
+    "battery": "LP-E10 (≈500 disparos)",
+    "notes": [
+      "Visor óptico (pentaespejo, 95 %): lo que ves no refleja la exposición; mira el histograma después de disparar.",
+      "9 puntos de AF por el visor; en Live View el AF es por contraste y lento: enfoca por el visor para sujetos en movimiento.",
+      "Sin detección de sujeto ni AF de ojo: usa el punto central (el único en cruz) y recompón.",
+      "Medición: evaluativa, parcial y ponderada al centro. No tiene puntual: usa parcial para contraluces.",
+      "ISO útil hasta 1600; a 3200 el ruido ya es evidente. Sube la exposición con luz, no con ISO.",
+      "Ráfaga de 3 fps: para acción, anticipa y dispara a ráfagas cortas.",
+      "Flash integrado (NG 9,2): relleno de emergencia; con Speedlite externo la sincro es 1/200 s."
+    ],
+    "warnings": [
+      "Los presets son puntos de partida: revisa siempre el histograma y ajusta a la luz real."
+    ],
+    "ndReference": [
+      {
+        "name": "CPL",
+        "stops": 1.5
+      },
+      {
+        "name": "ND2",
+        "stops": 1
+      },
+      {
+        "name": "ND4",
+        "stops": 2
+      },
+      {
+        "name": "ND8",
+        "stops": 3
+      },
+      {
+        "name": "ND64",
+        "stops": 6
+      },
+      {
+        "name": "ND1000",
+        "stops": 10
+      },
+      {
+        "name": "ND100000 (solar)",
+        "stops": 16.6
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Canon Europe — EOS 2000D Specifications",
+      "url": "https://www.canon-europe.com/cameras/eos-2000d/specifications/",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "title": "Canon UK — EOS 2000D Specifications",
+      "url": "https://www.canon.co.uk/cameras/eos-2000d/specifications/",
+      "checkedOn": "2026-12-21"
+    }
+  ]
+}

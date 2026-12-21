@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "rf-16",
+  "packVersion": 1,
+  "accessory": {
+    "id": "rf-16",
+    "kind": "lens",
+    "name": "Canon RF 16mm f/2.8 STM",
+    "details": "Angular compacto (165 g), STM silencioso: vlog, interiores estrechos, falso macro a 13 cm",
+    "focalMin": 16,
+    "focalMax": 16,
+    "maxAperture": 2.8,
+    "filterThread": 43,
+    "mountId": "canon-rf",
+    "guide": {
+      "summary": "Gran angular fijo muy pequeño y barato (165 g), f/2.8, que en la R7 equivale a 26 mm: un «paisaje/vlog» de bolsillo con enfoque mínimo de 13 cm.",
+      "setup": [
+        "RF nativo: directo en la R7. Interruptor FOCUS/CONTROL: en CONTROL el anillo sirve para ISO o compensación (asígnalo en la cámara).",
+        "Rosca 43 mm: necesitas anillo step-up para tus filtros."
+      ],
+      "inUse": [
+        "Corrige mucho por software (distorsión y viñeteo): deja activadas las correcciones de objetivo en la R7 y en el revelado.",
+        "f/5.6–8 para máxima nitidez en esquinas; f/2.8 para interiores y noche.",
+        "A 13 cm del sujeto, primeros planos exagerados muy creativos."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "viajes",
+            "calle"
+          ],
+          "tip": "Es el objetivo para llevar en el bolsillo del abrigo: f/5.6, enfoque a 2 m y dispara desde la cadera."
+        },
+        {
+          "sceneIds": [
+            "via-lactea"
+          ],
+          "tip": "Vale para astro de emergencia a f/2.8, 20 s, ISO 3200, pero el Sigma 10-18 es mejor."
+        }
+      ],
+      "cautions": [
+        "Si usas FOCUS en el anillo, el enfoque manual es electrónico y no tiene topes."
+      ],
+      "specs": [
+        "RF · 16 mm f/2.8–22 · enfoque mín. 13 cm · 0,26× · filtro 43 mm · 165 g · STM"
+      ],
+      "sources": [
+        {
+          "title": "Canon RF 16mm F2.8 STM (web Canon)",
+          "url": "https://www.canon-europe.com/lenses/rf-16mm-f2-8-stm-lens/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Canon RF 16mm F2.8 STM (web Canon)",
+      "url": "https://www.canon-europe.com/lenses/rf-16mm-f2-8-stm-lens/"
+    }
+  ]
+}

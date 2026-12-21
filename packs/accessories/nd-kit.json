@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "nd-kit",
+  "packVersion": 1,
+  "accessory": {
+    "id": "nd-kit",
+    "kind": "filter",
+    "name": "Kit Neewer 77 mm ND2/ND4/ND8 (+UV, CPL, FLD)",
+    "details": "ND8 = 3 pasos, para agua sedosa a media luz; apila con CPL. UV y FLD, guardados",
+    "features": [
+      "nd-weak"
+    ],
+    "guide": {
+      "summary": "Kit de filtros ND suaves de 77 mm (ND2, ND4, ND8 = 1, 2 y 3 pasos) más UV, CPL y FLD. Sirven para alargar un poco la exposición de día (agua sedosa, paneos) y para vídeo a 1/50 s a pleno sol; se pueden apilar (ND4+ND8 = 5 pasos).",
+      "setup": [
+        "Enrosca uno o dos como máximo: tres filtros apilados viñetean en gran angular.",
+        "Quita el UV si pones ND: cada cristal resta nitidez."
+      ],
+      "inUse": [
+        "Cálculo rápido: cada paso duplica el tiempo. 1/60 → ND8 → 1/8. Usa la calculadora ND de Referencia.",
+        "Para agua sedosa de verdad (1–30 s) de día hace falta ND64–ND1000: este kit solo llega a 5 pasos apilado; espera a la hora azul o ciérrate a f/16.",
+        "En vídeo: ND8 a pleno sol suele dar 1/50 s a f/4–5.6 ISO 100.",
+        "El FLD es para fluorescentes antiguos: hoy prácticamente no sirve (ajusta el balance de blancos)."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "agua-sedosa",
+            "cascada"
+          ],
+          "tip": "En sombra o día nublado: ND4+ND8 (5 pasos), f/11, ISO 100 → 1–2 s. Trípode y temporizador."
+        },
+        {
+          "sceneIds": [
+            "video"
+          ],
+          "tip": "ND8 para mantener 1/50 s a f/4 a pleno sol."
+        },
+        {
+          "sceneIds": [
+            "paneo"
+          ],
+          "tip": "ND4 para bajar a 1/30 a pleno sol sin cerrar demasiado."
+        }
+      ],
+      "cautions": [
+        "Nunca para el Sol.",
+        "Los ND baratos pueden dar dominante de color: corrige el balance de blancos en RAW."
+      ],
+      "specs": [
+        "77 mm · ND2 (1 EV) · ND4 (2 EV) · ND8 (3 EV) · UV · CPL · FLD"
+      ],
+      "sources": [
+        {
+          "title": "Neewer — kits de filtros 77 mm (web oficial)",
+          "url": "https://neewer.com/"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Neewer — kits de filtros 77 mm (web oficial)",
+      "url": "https://neewer.com/"
+    }
+  ]
+}

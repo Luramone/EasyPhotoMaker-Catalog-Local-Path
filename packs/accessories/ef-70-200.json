@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "ef-70-200",
+  "packVersion": 1,
+  "accessory": {
+    "id": "ef-70-200",
+    "kind": "lens",
+    "name": "Canon EF 70-200mm f/2.8L IS II",
+    "details": "Serie L, la mejor óptica del kit. Fauna, deporte, retrato con compresión (con adaptador EF-EOS R)",
+    "focalMin": 70,
+    "focalMax": 200,
+    "maxAperture": 2.8,
+    "needsAdapter": true,
+    "filterThread": 77,
+    "adapterFeature": "adapter-ef-rf",
+    "mountId": "canon-ef",
+    "guide": {
+      "summary": "Teleobjetivo profesional luminoso (f/2.8 constante) con estabilizador de 4 pasos y sellado. En la R7 (APS-C) equivale a 112–320 mm: retrato con fondo fundido, deporte, fauna y detalles lejanos. Va en la R7 con el adaptador EF-EOS R sin perder AF ni IS.",
+      "setup": [
+        "Monta el adaptador EF-EOS R en la cámara y el objetivo en el adaptador; comprueba el clic de bloqueo de ambos.",
+        "Interruptores: AF/MF · límite de enfoque 1,2 m–∞ o 2,5 m–∞ (usa 2,5 m–∞ para deporte y fauna: el AF busca menos) · STABILIZER ON · MODE 1 (general) o 2 (paneos).",
+        "Pon el parasol ET-87: evita destellos y protege la lente frontal.",
+        "En trípode usa la zapata del propio objetivo (anillo de trípode), no la de la cámara: el conjunto se equilibra y no fuerza la montura."
+      ],
+      "inUse": [
+        "A f/2.8 ya es nítido; a f/4–5.6 es donde más rinde. Para retrato de cuerpo entero 135–200 mm (eq. 216–320 mm) a f/2.8–4.",
+        "Velocidad mínima a pulso sin IS: 1/(focal × 1,6); con IS puedes bajar 3–4 pasos si el sujeto está quieto. Si el sujeto se mueve, manda su velocidad: 1/500–1/1000.",
+        "IS MODE 2 al seguir sujetos (paneo de coches, ciclistas): solo compensa el eje perpendicular al barrido.",
+        "Con el Extender EF 1.4x II: 98–280 mm f/4 (eq. 157–448 mm); el AF sigue funcionando en la R7. Pierdes 1 paso de luz.",
+        "Enfoque: Servo + detección de sujeto (personas/animales/vehículos) y zona flexible en la R7; One-Shot solo para retratos quietos.",
+        "Pesa 1,5 kg: con el gimbal estás al límite; a pulso, apoya el codo en el cuerpo o usa monopié en sesiones largas."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "retrato-exterior",
+            "retrato-contraluz"
+          ],
+          "tip": "135–200 mm a f/2.8, sujeto a 3–5 m y fondo lejos: separación máxima. IS ON, 1/320 o más."
+        },
+        {
+          "categories": [
+            "accion"
+          ],
+          "tip": "Límite de enfoque 2,5 m–∞, IS MODE 2 si barres, Servo + caso de seguimiento, 1/1000, ISO auto hasta 6400, ráfaga H+."
+        },
+        {
+          "sceneIds": [
+            "fauna",
+            "aves"
+          ],
+          "tip": "Con el Extender 1.4x: 280 mm f/4 (eq. 448 mm). Enfoca al ojo con detección de animales; 1/1000–1/2000 para aves en vuelo."
+        },
+        {
+          "sceneIds": [
+            "luna"
+          ],
+          "tip": "200 mm + Extender 1.4x = 280 mm (eq. 448 mm) a f/8, 1/125, ISO 200 sobre trípode con IS OFF; enfoca en vivo con lupa 10×."
+        }
+      ],
+      "cautions": [
+        "Con IS ON en trípode firme puede «vagar»: apágalo en exposiciones largas o cuando uses disparador remoto.",
+        "Los filtros son de 77 mm: tu CPL, Black Mist y ND solar de 77 van directos.",
+        "Junta de goma en la montura: puede marcar ligeramente el adaptador; es normal."
+      ],
+      "specs": [
+        "EF · 70–200 mm f/2.8–32 · 8 palas · enfoque mín. 1,2 m · ampliación 0,21× · IS 4 pasos (modos 1 y 2) · USM anular",
+        "Filtro 77 mm · 88,8 × 199 mm · ≈1,49 kg · parasol ET-87 · compatible con Extender EF 1.4x y 2x",
+        "En R7 (×1,6): 112–320 mm eq."
+      ],
+      "sources": [
+        {
+          "title": "Canon EF 70-200mm f/2.8L IS II USM — especificaciones",
+          "url": "https://www.canon.co.uk/lenses/ef-70-200mm-f-2-8l-is-ii-usm-lens/specification.html"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Canon EF 70-200mm f/2.8L IS II USM — especificaciones",
+      "url": "https://www.canon.co.uk/lenses/ef-70-200mm-f-2-8l-is-ii-usm-lens/specification.html"
+    }
+  ]
+}

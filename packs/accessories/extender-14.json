@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "extender-14",
+  "packVersion": 1,
+  "accessory": {
+    "id": "extender-14",
+    "kind": "other",
+    "name": "Canon Extender EF 1.4x II",
+    "details": "Con el 70-200: 98-280 mm (157–448 mm eq.), pierdes 1 paso (f/4). AF completo en la R7",
+    "features": [
+      "teleconverter"
+    ],
+    "teleconverterFactor": 1.4,
+    "mountId": "canon-ef",
+    "guide": {
+      "summary": "Multiplicador de focal 1,4× para teleobjetivos EF de la serie L (se monta entre el objetivo y el adaptador). Multiplica la focal ×1,4 y hace perder 1 paso de luz. Compatible con tus dos EF 70-200; no sirve con los Sigma, los RF ni los EF-S.",
+      "setup": [
+        "Con la cámara apagada: objetivo → extensor → adaptador EF-EOS R → cámara. El elemento frontal del extensor sobresale: solo entra en objetivos compatibles (teles L).",
+        "Comprueba en la cámara que la apertura máxima mostrada ha cambiado (f/2.8 → f/4; f/4 → f/5.6): es la señal de que la comunicación es correcta."
+      ],
+      "inUse": [
+        "EF 70-200 f/2.8 II + 1,4×: 98–280 mm f/4 (eq. 157–448 mm), AF completo en la R7.",
+        "EF 70-200 f/4L IS + 1,4×: 98–280 mm f/5.6 (eq. 157–448 mm); AF funciona en la R7 (en la 2000D solo el punto central y más lento).",
+        "Cierra ½–1 paso respecto a la máxima para recuperar nitidez: f/5.6 en el 2.8, f/8 en el f/4.",
+        "Sube la velocidad en proporción: a 280 mm (eq. 448) a pulso, 1/500 con IS, 1/1000 si el sujeto se mueve."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "fauna",
+            "aves",
+            "luna"
+          ],
+          "tip": "Es el accesorio que más alcance te da: móntalo antes de salir, no en el campo con polvo."
+        },
+        {
+          "categories": [
+            "accion"
+          ],
+          "tip": "Para deporte en interior NO lo uses: pierdes un paso de luz que necesitas. Solo exterior con buena luz."
+        }
+      ],
+      "cautions": [
+        "Nunca lo fuerces en un objetivo no compatible: el elemento frontal golpea la lente trasera.",
+        "El adaptador EF-EOS R va siempre entre el extensor y la cámara, nunca entre objetivo y extensor."
+      ],
+      "specs": [
+        "×1,4 · −1 paso · compatible con teles EF L (70-200, 100-400, 300…) · el AF funciona hasta f/8 en la R7"
+      ],
+      "sources": [
+        {
+          "title": "Canon Extender EF 1.4x II (soporte Canon)",
+          "url": "https://www.usa.canon.com/support/p/extender-ef-1-4x-ii"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Canon Extender EF 1.4x II (soporte Canon)",
+      "url": "https://www.usa.canon.com/support/p/extender-ef-1-4x-ii"
+    }
+  ]
+}

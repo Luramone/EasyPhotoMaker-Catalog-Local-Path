@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "efs-55-250",
+  "packVersion": 1,
+  "accessory": {
+    "id": "efs-55-250",
+    "kind": "lens",
+    "name": "Canon EF-S 55-250mm f/4-5.6 IS",
+    "details": "Tele económico con IS. Oscuro en el extremo; buena luz",
+    "focalMin": 55,
+    "focalMax": 250,
+    "maxAperture": 4.0,
+    "mountId": "canon-ef-s",
+    "needsAdapter": true,
+    "filterThread": 58,
+    "guide": {
+      "summary": "Tele de kit EF-S 55-250 IS (eq. 88–400 mm): ligero y con estabilizador, buena opción de alcance barata para fauna y deporte de día; en la R7 con adaptador.",
+      "setup": [
+        "En la R7: adaptador EF-EOS R (punto blanco para EF-S). En la 2000D: directo."
+      ],
+      "inUse": [
+        "Cierra 1–2 pasos desde la máxima apertura para nitidez.",
+        "Con IS: activa STABILIZER solo a pulso."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "fauna",
+            "aves"
+          ],
+          "tip": "250 mm (eq. 400) a f/8, 1/1000, ISO auto: alcance similar al 70-200 + extensor con mucho menos peso."
+        }
+      ],
+      "cautions": [],
+      "specs": [],
+      "sources": [],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": []
+}

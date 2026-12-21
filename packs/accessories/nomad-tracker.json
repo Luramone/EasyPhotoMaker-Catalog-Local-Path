@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "nomad-tracker",
+  "packVersion": 1,
+  "accessory": {
+    "id": "nomad-tracker",
+    "kind": "other",
+    "name": "Seguidor estelar Nomad",
+    "details": "Compensa la rotación de la Tierra: minutos de exposición sin estrellas movidas",
+    "features": [
+      "tracker"
+    ],
+    "guide": {
+      "summary": "Seguidor estelar compacto (430 g, carga máx. 3,5 kg) que gira la cámara a la velocidad del cielo para hacer exposiciones largas de estrellas sin trazas. Su precisión depende por completo de alinearlo con el eje de la Tierra: la estrella Polar en el hemisferio norte.",
+      "setup": [
+        "Trípode bien asentado y nivelado → rótula 1 (apretada) → NOMAD en la rótula con su pieza de liberación rápida → rótula 2 sobre el adaptador rojo del NOMAD → cámara.",
+        "Enciende y elige «N» (hemisferio norte). LED: naranja cargando, verde cargado; puede funcionar enchufado a una batería externa por USB-C.",
+        "Alineación polar: monta el láser en el tornillo rojo trasero, enciéndelo y mueve la rótula 1 hasta que el punto verde caiga sobre la Polar (usa la herramienta «Estrella Polar» de Referencia para localizarla). Apágalo: nunca más de 30 s seguidos.",
+        "Afina: la Polar no está exactamente en el polo (≈ 0,7° de desvío). Con gran angular (≤ 24 mm) el láser basta; con 50 mm o más, usa el polar scope o una app de alineación.",
+        "Ya alineado, NO toques la rótula 1. Encuadra solo con la rótula 2. Enfoca a ∞ con la lupa sobre una estrella brillante y bloquea el enfoque."
+      ],
+      "inUse": [
+        "Tiempos orientativos con buena alineación: 16 mm → 2–4 min; 24 mm → 1–2 min; 50 mm → 30–60 s; 70–200 mm → 15–30 s y alineación muy cuidada. Empieza corto y revisa las esquinas a 100 %.",
+        "ISO 800–1600, diafragma 1 paso cerrado desde la máxima apertura; dispara con el intervalómetro o el temporizador de 2 s para no vibrar.",
+        "El suelo sale movido (el tracker sigue al cielo): haz una toma aparte sin tracker para el paisaje y fúndelas después, o acepta un primer plano lejano.",
+        "Haz 8–20 tomas iguales y apílalas (Sequator, Siril, DeepSkyStacker): baja el ruido más que subir ISO.",
+        "Autonomía unas 5 h; en frío se reduce: lleva la batería externa."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "via-lactea",
+            "seguidor"
+          ],
+          "tip": "Sigma 10-18 a 10–14 mm, f/2.8 → f/3.2, ISO 1600, 90–120 s. Comprueba las esquinas: si hay trazas, acorta antes que desalinear."
+        },
+        {
+          "sceneIds": [
+            "estelas"
+          ],
+          "tip": "Para estelas de estrellas NO uses el tracker: apágalo o quítalo; el tracker las elimina."
+        },
+        {
+          "sceneIds": [
+            "luna"
+          ],
+          "tip": "La Luna se mueve a una velocidad distinta de las estrellas: para la Luna el tracker no aporta nada a 1/125 s; déjalo apagado."
+        }
+      ],
+      "cautions": [
+        "El láser es potente: protege los ojos, nunca lo apuntes a personas ni aviones y no lo dejes encendido más de 30 s.",
+        "Aprieta el tornillo prisionero con la llave Allen y aflójalo antes de desmontar el adaptador de la rótula.",
+        "Temperatura de uso −5 °C a 45 °C."
+      ],
+      "specs": [
+        "Carga máx. 3,5 kg · 430 g · 89×67×55 mm",
+        "Batería 6,46 Wh ≈ 5 h · carga 2 h USB-C (5 V 1 A)",
+        "Hemisferio N/S seleccionable al encender"
+      ],
+      "sources": [
+        {
+          "title": "NOMAD Star Tracker — manual de usuario (PDF)",
+          "url": "https://www.bhphotovideo.com/lit_files/1287259.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "NOMAD Star Tracker — manual de usuario (PDF)",
+      "url": "https://www.bhphotovideo.com/lit_files/1287259.pdf"
+    }
+  ]
+}

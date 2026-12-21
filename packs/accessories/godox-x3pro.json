@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "accessoryPack",
+  "packId": "godox-x3pro",
+  "packVersion": 1,
+  "accessory": {
+    "id": "godox-x3pro",
+    "kind": "other",
+    "name": "Disparador Godox X3PRO-C",
+    "details": "TTL/HSS y grupos para el Neewer (sistema Godox X); disparador remoto",
+    "features": [
+      "flash-trigger",
+      "remote"
+    ],
+    "guide": {
+      "summary": "Disparador de flash por radio (2,4 GHz, sistema Godox X) con pantalla táctil que va en la zapata de la cámara y controla a distancia tus flashes compatibles: potencia, TTL, HSS y cortinilla sin tocar el flash. Con el Neewer Z2PRO-C funciona poniendo el flash en modo esclavo compatible con Godox X.",
+      "setup": [
+        "Carga por USB-C (unas 2 h). Mantén pulsado el botón de encendido hasta que aparezca «Godox».",
+        "Pon el MISMO canal (1–32) en el disparador y en el flash; si hay más gente con flashes, usa también un ID (1–99) igual en los dos. El escaneo de canales libres te enseña 8 canales sin interferencias.",
+        "Asigna el flash a un grupo (A–E admiten TTL y M; F y 0–9 solo M). En el Neewer: menú RX COMPAT → sistema Godox X, mismo canal/ID y grupo.",
+        "Móntalo en la zapata con la cámara apagada y bloquea la rueda. Haz un disparo de prueba con el botón TEST."
+      ],
+      "inUse": [
+        "TTL para empezar rápido (bodas, eventos, luz cambiante): corrige con la compensación ±3 EV por grupo. Cuando la foto ya te guste, pulsa TCM y convierte ese valor TTL a potencia manual fija: todas las fotos saldrán iguales.",
+        "M (manual) para retratos y producto con luz controlada: potencia de 1/1 a 1/256 en pasos de 1/3, por grupo.",
+        "HSS: actívalo en SYNC cuando quieras disparar por encima de la velocidad de sincronización (1/250 mecánico en la R7) para abrir el diafragma a pleno sol. Cuesta potencia: acerca el flash.",
+        "Segunda cortinilla: para estelas de luz con el sujeto congelado al final (coches, baile). Se elige también en SYNC.",
+        "Luz de ayuda AF: actívala con el icono AF cuando la cámara no enfoque en oscuridad.",
+        "Mantén pulsado un grupo para dejarlo en espera (OFF) sin perder su ajuste."
+      ],
+      "sceneTips": [
+        {
+          "sceneIds": [
+            "retrato-exterior",
+            "retrato-contraluz"
+          ],
+          "tip": "A pleno sol con fondo desenfocado: HSS activado, flash en grupo A a 1–1,5 m del sujeto, compensación −0,7 EV para que parezca luz natural."
+        },
+        {
+          "sceneIds": [
+            "retrato-interior",
+            "evento-interior",
+            "boda"
+          ],
+          "tip": "TTL, flash rebotado en techo o pared blanca (cabezal hacia arriba), compensación 0 a +0,3; cuando acierte, TCM y a manual."
+        },
+        {
+          "categories": [
+            "accion"
+          ],
+          "tip": "Para congelar con flash usa potencias bajas (1/32–1/128): el destello es más corto. Reciclaje más rápido también."
+        },
+        {
+          "sceneIds": [
+            "macro",
+            "flores",
+            "detalles"
+          ],
+          "tip": "Flash fuera de cámara en M a 1/16–1/64, muy cerca y con difusor: el disparador te deja ajustar la potencia desde la cámara sin moverte."
+        }
+      ],
+      "cautions": [
+        "No es resistente al agua.",
+        "Por debajo de 0,5 m entre disparador y flash puede fallar: activa el modo de distancia corta.",
+        "En uso mixto TTL/M de varios flashes manda el modo del flash principal.",
+        "Batería: no exponer a más de 60 °C; guardar al 50 % de carga si no se usa."
+      ],
+      "specs": [
+        "Sistema Godox Wireless X 2,4 GHz · 32 canales · 99 ID · 16 grupos",
+        "Modos TTL / M / Multi (1–100 destellos, 1–199 Hz) · HSS · 1.ª y 2.ª cortinilla",
+        "Alcance aprox. 0–100 m · batería interna USB-C · app Godox Flash por Bluetooth (clave inicial 000000)",
+        "Disparo remoto de la cámara: requiere receptor Godox XR (no incluido)"
+      ],
+      "sources": [
+        {
+          "title": "Manual Godox X3Pro (PDF oficial)",
+          "url": "https://godox.com/Downloads/Godox_X3Pro.pdf"
+        }
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    "inBag": false
+  },
+  "sources": [
+    {
+      "title": "Manual Godox X3Pro (PDF oficial)",
+      "url": "https://godox.com/Downloads/Godox_X3Pro.pdf"
+    }
+  ]
+}
